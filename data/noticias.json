@@ -450,6 +450,15 @@
     "cobertura_radio": "Toda la red Coquimbo"
   },
   {
+    "titulo": "Emergencia de buceo en Caleta Talquilla reabre debate por disponibilidad de cámara hiperbárica en la Región de Coquimbo",
+    "enlace": "https://ovallehoy.cl/emergencia-de-buceo-en-caleta-talquilla-reabre-debate-por-disponibilidad-de-camara-hiperbarica-en-la-region-de-coquimbo/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "Ovalle Hoy",
+    "zona": "Ovalle / Limarí",
+    "cobertura_radio": "Monte Patria 96.3 FM"
+  },
+  {
     "titulo": "Llaman a postular al subsidio eléctrico para acceder a descuentos en cuentas de la luz",
     "enlace": "https://ovallehoy.cl/llaman-a-postular-al-subsidio-electrico-para-acceder-a-descuentos-en-cuentas-de-la-luz/",
     "descripcion": "",
@@ -524,15 +533,6 @@
   {
     "titulo": "Agricultoras del Norte Chico podrán postular a concurso de la CNR exclusivo para mujeres",
     "enlace": "https://ovallehoy.cl/agricultoras-del-norte-chico-podran-postular-a-concurso-de-la-cnr-exclusivo-para-mujeres/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "Ovalle Hoy",
-    "zona": "Ovalle / Limarí",
-    "cobertura_radio": "Monte Patria 96.3 FM"
-  },
-  {
-    "titulo": "Monte Patria fortalece su red comunitaria con programa de formación y apoyo entre dirigentes",
-    "enlace": "https://ovallehoy.cl/monte-patria-fortalece-su-red-comunitaria-con-programa-de-formacion-y-apoyo-entre-dirigentes/",
     "descripcion": "",
     "publicado": "",
     "medio": "Ovalle Hoy",
@@ -630,6 +630,15 @@
     "cobertura_radio": "Monte Patria 96.3 FM"
   },
   {
+    "titulo": "Encuentro de Artesanos Locales y Conversatorio 2026 en Combarbalá tendrá música y oficios patrimoniales",
+    "enlace": "https://www.elcombarbalino.cl/2026/12/08/encuentro-de-artesanos-locales-y-conversatorio-2026-en-combarbala-tendra-musica-y-oficios-patrimoniales/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "El Combarbalino",
+    "zona": "Combarbalá",
+    "cobertura_radio": "Monte Patria 96.3 FM"
+  },
+  {
     "titulo": "Campaña ‘Una Navidad con más sonrisas’ busca regalos para niños de Combarbalá",
     "enlace": "https://www.elcombarbalino.cl/2026/12/07/campana-una-navidad-con-mas-sonrisas-busca-regalos-para-ninos-de-combarbala/",
     "descripcion": "",
@@ -704,15 +713,6 @@
   {
     "titulo": "Remate. Derechos de aprovechamiento de agua referentes a 25,18 acciones de agua del Embalse  de Cogotí",
     "enlace": "https://www.elcombarbalino.cl/2026/11/26/remate-derechos-de-aprovechamiento-de-agua-referentes-a-2518-acciones-de-agua-del-embalse-de-cogoti-2/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "El Combarbalino",
-    "zona": "Combarbalá",
-    "cobertura_radio": "Monte Patria 96.3 FM"
-  },
-  {
-    "titulo": "Combarbalá celebrará el 2° Festival de Cine Miradas Mayores con dos jornadas gratuitas para toda la comunidad",
-    "enlace": "https://www.elcombarbalino.cl/2026/11/25/combarbala-celebrara-el-2-festival-de-cine-miradas-mayores-con-dos-jornadas-gratuitas-para-toda-la-comunidad/",
     "descripcion": "",
     "publicado": "",
     "medio": "El Combarbalino",
@@ -900,8 +900,8 @@
     "cobertura_radio": "Illapel 101.1 FM"
   },
   {
-    "titulo": "Puente Fiscal de Salamanca cede y queda cerrado para vehículos y peatones",
-    "enlace": "https://veetv.cl/puente-fiscal-de-salamanca-cierre/",
+    "titulo": "Levantan prohibición de baño en playas Matagorda y Pichidangui por fragata portuguesa",
+    "enlace": "https://veetv.cl/levantan-prohibicion-bano-playas-matagorda-pichidangui-fragata-portuguesa/",
     "descripcion": "",
     "publicado": "",
     "medio": "VeeTV",
@@ -909,8 +909,8 @@
     "cobertura_radio": "Illapel 101.1 FM / Salamanca 88.3 FM"
   },
   {
-    "titulo": "Cierran playa Matagorda por fragata portuguesa y mantienen vigilancia en Los Vilos",
-    "enlace": "https://veetv.cl/cierran-playa-matagorda-por-fragata-portuguesa/",
+    "titulo": "Puente Fiscal de Salamanca cede y queda cerrado para vehículos y peatones",
+    "enlace": "https://veetv.cl/puente-fiscal-de-salamanca-cierre/",
     "descripcion": "",
     "publicado": "",
     "medio": "VeeTV",
@@ -1098,6 +1098,96 @@
     "cobertura_radio": "Los Vilos 98.5 FM"
   },
   {
+    "titulo": "Playa de Pichidangui entre las tres con prohibición de baño en la región",
+    "enlace": "https://www.davidnoticias.cl/playa-de-pichidangui-entre-las-tres-con-prohibicion-de-bano-en-la-region/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "David Noticias",
+    "zona": "Los Vilos",
+    "cobertura_radio": "Los Vilos 98.5 FM"
+  },
+  {
+    "titulo": "Enseñanza y minería mueven el empleo regional",
+    "enlace": "https://www.davidnoticias.cl/ensenanza-y-mineria-mueven-el-empleo-regional/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "David Noticias",
+    "zona": "Los Vilos",
+    "cobertura_radio": "Los Vilos 98.5 FM"
+  },
+  {
+    "titulo": "Cierran preventivamente playa Mata Gorda de Los Vilos tras detectar presencia de fragata portuguesa",
+    "enlace": "https://www.davidnoticias.cl/cierran-preventivamente-playa-mata-gorda-de-los-vilos-tras-detectar-presencia-de-fragata-portuguesa/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "David Noticias",
+    "zona": "Los Vilos",
+    "cobertura_radio": "Los Vilos 98.5 FM"
+  },
+  {
+    "titulo": "Illapel: rescatan a 17 perros víctimas de graves condiciones de maltrato en presunto criadero clandestino",
+    "enlace": "https://www.davidnoticias.cl/illapel-rescatan-a-17-perros-victimas-de-graves-condiciones-de-maltrato-en-presunto-criadero-clandestino/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "David Noticias",
+    "zona": "Los Vilos",
+    "cobertura_radio": "Los Vilos 98.5 FM"
+  },
+  {
+    "titulo": "Alerta Roja se mantiene en siete comunas de Coquimbo por riesgo de desbordes: Salamanca e Illapel registran sectores afectados y personas aisladas",
+    "enlace": "https://www.davidnoticias.cl/alerta-roja-se-mantiene-en-siete-comunas-de-coquimbo-por-riesgo-de-desbordes-salamanca-e-illapel-registran-sectores-afectados-y-personas-aisladas/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "David Noticias",
+    "zona": "Los Vilos",
+    "cobertura_radio": "Los Vilos 98.5 FM"
+  },
+  {
+    "titulo": "Emergencia en Salamanca: cede estructura del Puente Fiscal y alcalde exige soluciones urgentes a Vialidad",
+    "enlace": "https://www.davidnoticias.cl/emergencia-en-salamanca-cede-estructura-del-puente-fiscal-y-alcalde-exige-soluciones-urgentes-a-vialidad/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "David Noticias",
+    "zona": "Los Vilos",
+    "cobertura_radio": "Los Vilos 98.5 FM"
+  },
+  {
+    "titulo": "Los Vilos rindió homenaje a sus músicos locales en emotiva jornada de reconocimiento y celebración",
+    "enlace": "https://www.davidnoticias.cl/los-vilos-rindio-homenaje-a-sus-musicos-locales-en-emotiva-jornada-de-reconocimiento-y-celebracion/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "David Noticias",
+    "zona": "Los Vilos",
+    "cobertura_radio": "Los Vilos 98.5 FM"
+  },
+  {
+    "titulo": "Los Vilos lanza su Plan de Desarrollo Turístico para proyectar la comuna a nivel nacional e internacional",
+    "enlace": "https://www.davidnoticias.cl/los-vilos-lanza-su-plan-de-desarrollo-turistico-para-proyectar-la-comuna-a-nivel-nacional-e-internacional/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "David Noticias",
+    "zona": "Los Vilos",
+    "cobertura_radio": "Los Vilos 98.5 FM"
+  },
+  {
+    "titulo": "Amenaza de muerte contra el alcalde de Los Vilos, Christian Gross, pone en alerta a las policías y genera preocupación en el ámbito comunal",
+    "enlace": "https://www.davidnoticias.cl/amenaza-de-muerte-contra-el-alcalde-de-los-vilos-christian-gross-pone-en-alerta-a-las-policias-y-genera-preocupacion-en-el-ambito-comunal/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "David Noticias",
+    "zona": "Los Vilos",
+    "cobertura_radio": "Los Vilos 98.5 FM"
+  },
+  {
+    "titulo": "Pérdidas por más de US$10 mil millones en operaciones de AFP reabren cuestionamientos al sistema previsional",
+    "enlace": "https://www.davidnoticias.cl/perdidas-por-mas-de-us10-mil-millones-en-operaciones-de-afp-reabren-cuestionamientos-al-sistema-previsional/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "David Noticias",
+    "zona": "Los Vilos",
+    "cobertura_radio": "Los Vilos 98.5 FM"
+  },
+  {
     "titulo": "El arte y la cultura llegan a cada rincón de Andacollo: Décimo Programa Cultural despliega actividades gratuitas",
     "enlace": "https://www.elandacollino.cl/2026/12/07/el-arte-y-la-cultura-llegan-a-cada-rincon-de-andacollo-decimo-programa-cultural-despliega-actividades-gratuitas/",
     "descripcion": "",
@@ -1278,8 +1368,8 @@
     "cobertura_radio": "Cobertura IV Región"
   },
   {
-    "titulo": "De Fiambalá a Copiapó: ocho ciclistas cruzaron el Paso San Francisco para revivir histórica travesía",
-    "enlace": "https://www.atacamanoticias.cl/2026/12/08/de-fiambala-a-copiapo-ocho-ciclistas-cruzaron-el-paso-san-francisco-para-revivir-historica-travesia/",
+    "titulo": "CNR invita a agricultoras de Atacama a postular a concurso exclusivo para mujeres",
+    "enlace": "https://www.atacamanoticias.cl/2026/12/09/cnr-invita-a-agricultoras-de-atacama-a-postular-a-concurso-exclusivo-para-mujeres/",
     "descripcion": "",
     "publicado": "",
     "medio": "Atacama Noticias",
@@ -1287,8 +1377,8 @@
     "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
   },
   {
-    "titulo": "Netanyahu llama a manifestarse ante el parlamento para frenar el Gobierno de Eisenkot",
-    "enlace": "https://www.atacamanoticias.cl/2026/12/08/netanyahu-llama-a-manifestarse-ante-el-parlamento-para-frenar-el-gobierno-de-eisenkot/",
+    "titulo": "SAG inició campaña de control de mosca de la fruta en Caldera",
+    "enlace": "https://www.atacamanoticias.cl/2026/12/09/sag-inicio-campana-de-control-de-mosca-de-la-fruta-en-caldera/",
     "descripcion": "",
     "publicado": "",
     "medio": "Atacama Noticias",
@@ -1296,8 +1386,8 @@
     "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
   },
   {
-    "titulo": "Con bendición a jinetes y decenas de fieles celebran la Inmaculada Concepción en San Carlos de Purén",
-    "enlace": "https://www.atacamanoticias.cl/2026/12/08/con-bendicion-a-jinetes-y-decenas-de-fieles-celebran-la-inmaculada-concepcion-en-san-carlos-de-puren/",
+    "titulo": "Copiapó: Con salida pedagógica al Museo Regional culminó ciclo de talleres TINTA 2026",
+    "enlace": "https://www.atacamanoticias.cl/2026/12/09/copiapo-con-salida-pedagogica-al-museo-regional-culmino-ciclo-de-talleres-tinta-2026/",
     "descripcion": "",
     "publicado": "",
     "medio": "Atacama Noticias",
@@ -1305,8 +1395,8 @@
     "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
   },
   {
-    "titulo": "Cuesta arriba para el Gobierno: proyecto que regula apuestas online enfrenta resistencia en el Senado",
-    "enlace": "https://www.atacamanoticias.cl/2026/12/08/cuesta-arriba-para-el-gobierno-proyecto-que-regula-apuestas-online-enfrenta-resistencia-en-el-senado/",
+    "titulo": "INIA Intihuasi profundiza en el comportamiento del quintral para mejorar su control en Huasco",
+    "enlace": "https://www.atacamanoticias.cl/2026/12/09/inia-intihuasi-profundiza-en-el-comportamiento-del-quintral-para-mejorar-su-control-en-huasco/",
     "descripcion": "",
     "publicado": "",
     "medio": "Atacama Noticias",
@@ -1314,8 +1404,8 @@
     "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
   },
   {
-    "titulo": "McLaren se potencia pensando a futuro: ficha a joven piloto español y asciende a la hija de Hakkinen",
-    "enlace": "https://www.atacamanoticias.cl/2026/12/08/mclaren-se-potencia-pensando-a-futuro-ficha-a-joven-piloto-espanol-y-asciende-a-la-hija-de-hakkinen/",
+    "titulo": "Nancy Pelosi se despide del Congreso de EEUU tras casi cuatro décadas de trayectoria política",
+    "enlace": "https://www.atacamanoticias.cl/2026/12/09/nancy-pelosi-se-despide-del-congreso-de-eeuu-tras-casi-cuatro-decadas-de-trayectoria-politica/",
     "descripcion": "",
     "publicado": "",
     "medio": "Atacama Noticias",
@@ -1323,8 +1413,8 @@
     "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
   },
   {
-    "titulo": "EE.UU. acusa a tres personas de desviar tecnología de Nvidia a China a través de Megaspeed",
-    "enlace": "https://www.atacamanoticias.cl/2026/12/08/ee-uu-acusa-a-tres-personas-de-desviar-tecnologia-de-nvidia-a-china-a-traves-de-megaspeed/",
+    "titulo": "Vientos de más de 100 kilómetros por hora causan emergencias en la capital de Paraguay",
+    "enlace": "https://www.atacamanoticias.cl/2026/12/09/vientos-de-mas-de-100-kilometros-por-hora-causan-emergencias-en-la-capital-de-paraguay/",
     "descripcion": "",
     "publicado": "",
     "medio": "Atacama Noticias",
@@ -1332,8 +1422,8 @@
     "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
   },
   {
-    "titulo": "Lúdico reportaje en Inglaterra a Ángel Díaz, chileno que brilló en FA Cup en club de séptima división",
-    "enlace": "https://www.atacamanoticias.cl/2026/12/08/ludico-reportaje-en-inglaterra-a-angel-diaz-chileno-que-brillo-en-fa-cup-en-club-de-septima-division/",
+    "titulo": "Diputado Kunstmann y proyecto sobre apuestas ilegales: “En primera instancia yo estaría en contra”",
+    "enlace": "https://www.atacamanoticias.cl/2026/12/09/diputado-kunstmann-y-proyecto-sobre-apuestas-ilegales-en-primera-instancia-yo-estaria-en-contra/",
     "descripcion": "",
     "publicado": "",
     "medio": "Atacama Noticias",
@@ -1341,8 +1431,8 @@
     "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
   },
   {
-    "titulo": "Diputado Tomás Kast (EVO) a favor de legislar sobre apuestas ilegales: pide que paguen mayor impuesto",
-    "enlace": "https://www.atacamanoticias.cl/2026/12/08/diputado-tomas-kast-evo-a-favor-de-legislar-sobre-apuestas-ilegales-pide-que-paguen-mayor-impuesto/",
+    "titulo": "Quién es Guillermo Rolando, el exsubsecretario de Piñera que sucedería a Iván Poduje en Vivienda",
+    "enlace": "https://www.atacamanoticias.cl/2026/12/09/quien-es-guillermo-rolando-el-exsubsecretario-de-pinera-que-sucederia-a-ivan-poduje-en-vivienda/",
     "descripcion": "",
     "publicado": "",
     "medio": "Atacama Noticias",
@@ -1350,8 +1440,8 @@
     "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
   },
   {
-    "titulo": "Pellegrini pide al Betis cambiar chip tras vencer a Atlético: “Partido disfrutado, partido olvidado”",
-    "enlace": "https://www.atacamanoticias.cl/2026/12/08/pellegrini-pide-al-betis-cambiar-chip-tras-vencer-a-atletico-partido-disfrutado-partido-olvidado/",
+    "titulo": "Diputado Rivas (PS) afirma que no apoyará una posible regulación de las apuestas ilegales",
+    "enlace": "https://www.atacamanoticias.cl/2026/12/08/diputado-rivas-ps-afirma-que-no-apoyara-una-posible-regulacion-de-las-apuestas-ilegales/",
     "descripcion": "",
     "publicado": "",
     "medio": "Atacama Noticias",
@@ -1359,8 +1449,8 @@
     "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
   },
   {
-    "titulo": "Hombre de 50 años fue atacado con perdigones en campamento de Rahue Alto en Osorno",
-    "enlace": "https://www.atacamanoticias.cl/2026/12/08/hombre-de-50-anos-fue-atacado-con-perdigones-en-campamento-de-rahue-alto-en-osorno/",
+    "titulo": "Arrau tras detención de hermanos Ñanco: Gobierno trabaja para que “pronto pisen suelo chileno”",
+    "enlace": "https://www.atacamanoticias.cl/2026/12/08/arrau-tras-detencion-de-hermanos-nanco-gobierno-trabaja-para-que-pronto-pisen-suelo-chileno/",
     "descripcion": "",
     "publicado": "",
     "medio": "Atacama Noticias",
@@ -1458,6 +1548,42 @@
     "cobertura_radio": "Huasco - Freirina 97.1 FM"
   },
   {
+    "titulo": "Freirina se convierte en la primera comuna de Atacama con un plan de desarrollo para la pesca artesanal",
+    "enlace": "https://www.nostalgica.cl/freirina-se-convierte-en-la-primera-comuna-de-atacama-con-un-plan-de-desarrollo-para-la-pesca-artesanal/?utm_source=rss&utm_medium=rss&utm_campaign=freirina-se-convierte-en-la-primera-comuna-de-atacama-con-un-plan-de-desarrollo-para-la-pesca-artesanal",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "Nostalgica",
+    "zona": "Atacama",
+    "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
+  },
+  {
+    "titulo": "Desprendimiento de rocas en mina Fresia de Copiapó deja una persona fallecida",
+    "enlace": "https://www.nostalgica.cl/accidente-en-mina-frecia-de-copiapo-moviliza-a-equipos-de-emergencia-reportan-una-persona-involucrada/?utm_source=rss&utm_medium=rss&utm_campaign=accidente-en-mina-frecia-de-copiapo-moviliza-a-equipos-de-emergencia-reportan-una-persona-involucrada",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "Nostalgica",
+    "zona": "Atacama",
+    "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
+  },
+  {
+    "titulo": "Lundin Mining saluda a Copiapó en su 282° aniversario",
+    "enlace": "https://www.nostalgica.cl/lundin-mining-saluda-a-copiapo-en-su-282-aniversario/?utm_source=rss&utm_medium=rss&utm_campaign=lundin-mining-saluda-a-copiapo-en-su-282-aniversario",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "Nostalgica",
+    "zona": "Atacama",
+    "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
+  },
+  {
+    "titulo": "Copiapó celebró sus 282 años con multitudinario desfile cívico-militar",
+    "enlace": "https://www.nostalgica.cl/copiapo-celebro-sus-282-anos-con-multitudinario-desfile-civico-militar/?utm_source=rss&utm_medium=rss&utm_campaign=copiapo-celebro-sus-282-anos-con-multitudinario-desfile-civico-militar",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "Nostalgica",
+    "zona": "Atacama",
+    "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
+  },
+  {
     "titulo": "Copiapó celebra sus 282 años con Leo Rey y artistas locales en una gran fiesta familiar en el Parque Kaukari",
     "enlace": "https://www.nostalgica.cl/copiapo-celebra-sus-282-anos-con-leo-rey-y-artistas-locales-en-una-gran-fiesta-familiar-en-el-parque-kaukari/?utm_source=rss&utm_medium=rss&utm_campaign=copiapo-celebra-sus-282-anos-con-leo-rey-y-artistas-locales-en-una-gran-fiesta-familiar-en-el-parque-kaukari",
     "descripcion": "",
@@ -1467,38 +1593,11 @@
     "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
   },
   {
-    "titulo": "Fallece Frank Miller: el hombre detrás de la versión más oscura de Batman",
-    "enlace": "https://www.nostalgica.cl/fallece-frank-miller-el-hombre-detras-de-la-version-mas-oscura-de-batman/?utm_source=rss&utm_medium=rss&utm_campaign=fallece-frank-miller-el-hombre-detras-de-la-version-mas-oscura-de-batman",
+    "titulo": "Accidente minero deja una persona fallecida en mina Fresia de Copiapó",
+    "enlace": "https://www.maray.cl/atacama/08/12/2026/reportan-accidente-minero-con-una-persona-involucrada-en-copiapo/",
     "descripcion": "",
     "publicado": "",
-    "medio": "Nostalgica",
-    "zona": "Atacama",
-    "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
-  },
-  {
-    "titulo": "Alto del Carmen sigue bajo Alerta Roja con 63 personas aisladas y nuevos daños viales",
-    "enlace": "https://www.nostalgica.cl/alto-del-carmen-sigue-bajo-alerta-roja-con-63-personas-aisladas-y-nuevos-danos-viales/?utm_source=rss&utm_medium=rss&utm_campaign=alto-del-carmen-sigue-bajo-alerta-roja-con-63-personas-aisladas-y-nuevos-danos-viales",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "Nostalgica",
-    "zona": "Atacama",
-    "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
-  },
-  {
-    "titulo": "“Ahora nadie quiere comer ningún sapo”: Tohá arremete contra Poduje por salida ’de película’ del Minvu",
-    "enlace": "https://www.nostalgica.cl/ahora-nadie-quiere-comer-ningun-sapo-toha-arremete-contra-poduje-por-salida-de-pelicula-del-minvu/?utm_source=rss&utm_medium=rss&utm_campaign=ahora-nadie-quiere-comer-ningun-sapo-toha-arremete-contra-poduje-por-salida-de-pelicula-del-minvu",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "Nostalgica",
-    "zona": "Atacama",
-    "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
-  },
-  {
-    "titulo": "Exfutbolista sudafricano murió apuñalado: Lo encontraron en un arroyo",
-    "enlace": "https://www.nostalgica.cl/exfutbolista-sudafricano-murio-apunalado-lo-encontraron-en-un-arroyo/?utm_source=rss&utm_medium=rss&utm_campaign=exfutbolista-sudafricano-murio-apunalado-lo-encontraron-en-un-arroyo",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "Nostalgica",
+    "medio": "Maray",
     "zona": "Atacama",
     "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
   },
@@ -1577,15 +1676,6 @@
   {
     "titulo": "Gustavo Quinteros abre la puerta a dirigir la selección chilena",
     "enlace": "https://www.maray.cl/deportes/08/12/2026/gustavo-quinteros-abre-la-puerta-a-dirigir-la-seleccion-chilena/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "Maray",
-    "zona": "Atacama",
-    "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
-  },
-  {
-    "titulo": "Vozinha obtiene el premio a la mejor atajada del fútbol chileno en 2026",
-    "enlace": "https://www.maray.cl/deportes/08/12/2026/vozinha-obtiene-el-premio-a-la-mejor-atajada-del-futbol-chileno-en-2026/",
     "descripcion": "",
     "publicado": "",
     "medio": "Maray",
@@ -1773,8 +1863,8 @@
     "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
   },
   {
-    "titulo": "UNO afp lidera la rentabilidad en cuatro de los cinco Multifondos en los últimos tres años",
-    "enlace": "https://g5noticias.cl/2026/12/08/uno-afp-lidera-la-rentabilidad-en-cuatro-de-los-cinco-multifondos-en-los-ultimos-tres-anos/",
+    "titulo": "Almuerzos por menos de $5.000: Revelan las mejores y más baratas opciones en Santiago, Valparaíso y Concepción",
+    "enlace": "https://g5noticias.cl/2026/12/09/almuerzos-por-menos-de-5-000-revelan-las-mejores-y-mas-baratas-opciones-en-santiago-valparaiso-y-concepcion/",
     "descripcion": "",
     "publicado": "",
     "medio": "G5",
@@ -1782,8 +1872,8 @@
     "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
   },
   {
-    "titulo": "Siete conductores de buses detenidos, seis de ellos por consumo de sustancias psicotrópicas en fiscalizaciones por peregrinación a Lo Vásquez",
-    "enlace": "https://g5noticias.cl/2026/12/08/siete-conductores-de-buses-detenidos-seis-de-ellos-por-consumo-de-sustancias-psicotropicas-en-fiscalizaciones-por-peregrinacion-a-lo-vasquez/",
+    "titulo": "Congreso Futuro 2027 abre sus inscripciones gratuitas e invita a la ciudadanía a crear su propia programación",
+    "enlace": "https://g5noticias.cl/2026/12/09/congreso-futuro-2027-abre-sus-inscripciones-gratuitas-e-invita-a-la-ciudadania-a-crear-su-propia-programacion/",
     "descripcion": "",
     "publicado": "",
     "medio": "G5",
@@ -1791,8 +1881,8 @@
     "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
   },
   {
-    "titulo": "USS presentó en Puerto Montt los nuevos tomos de su colección sobre la Historia de Chile",
-    "enlace": "https://g5noticias.cl/2026/12/08/uss-presento-en-puerto-montt-los-nuevos-tomos-de-su-coleccion-sobre-la-historia-de-chile/",
+    "titulo": "JobTrack revisa los portales de empleo por ti y te avisa cuándo postular",
+    "enlace": "https://g5noticias.cl/2026/12/09/jobtrack-revisa-los-portales-de-empleo-por-ti-y-te-avisa-cuando-postular/",
     "descripcion": "",
     "publicado": "",
     "medio": "G5",
@@ -1800,8 +1890,8 @@
     "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
   },
   {
-    "titulo": "¿Quién responde realmente ante un robo en estacionamientos de malls?",
-    "enlace": "https://g5noticias.cl/2026/12/08/quien-responde-realmente-ante-un-robo-en-estacionamientos-de-malls/",
+    "titulo": "Jetour lidera las ventas de SUV entre las marcas chinas en Chile durante noviembre",
+    "enlace": "https://g5noticias.cl/2026/12/09/jetour-lidera-las-ventas-de-suv-entre-las-marcas-chinas-en-chile-durante-noviembre/",
     "descripcion": "",
     "publicado": "",
     "medio": "G5",
@@ -1809,8 +1899,8 @@
     "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
   },
   {
-    "titulo": "Fragata portuguesa: las claves para reconocerla y evitar riesgos ante la presencia del organismo en 13 playas del país",
-    "enlace": "https://g5noticias.cl/2026/12/08/fragata-portuguesa-las-claves-para-reconocerla-y-evitar-riesgos-ante-la-presencia-del-organismo-en-13-playas-del-pais/",
+    "titulo": "Despedir a quienes previenen: la crisis de seguridad se profundiza. Por Yanino Riquelme González · Centro de estudios Contenido Público",
+    "enlace": "https://g5noticias.cl/2026/12/08/despedir-a-quienes-previenen-la-crisis-de-seguridad-se-profundiza-por-yanino-riquelme-gonzalez-%c2%b7-centro-de-estudios-contenido-publico/",
     "descripcion": "",
     "publicado": "",
     "medio": "G5",
@@ -1818,8 +1908,8 @@
     "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
   },
   {
-    "titulo": "Últimos días para postular: convocatoria especial de FPA financiará $1 millón para proyectos de Forjadores Ambientales",
-    "enlace": "https://g5noticias.cl/2026/12/08/ultimos-dias-para-postular-convocatoria-especial-de-fpa-financiara-1-millon-para-proyectos-de-forjadores-ambientales/",
+    "titulo": "Innovación co-creada en el Hospital de Quilpué suma su tercer reconocimiento del año y logra reducir en 71% las suspensiones de cirugías",
+    "enlace": "https://g5noticias.cl/2026/12/08/innovacion-co-creada-en-el-hospital-de-quilpue-suma-su-tercer-reconocimiento-del-ano-y-logra-reducir-en-71-las-suspensiones-de-cirugias/",
     "descripcion": "",
     "publicado": "",
     "medio": "G5",
@@ -1827,8 +1917,8 @@
     "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
   },
   {
-    "titulo": "Regiones aportan el 30% del negocio de Reale Seguros impulsadas por el dinamismo productivo local",
-    "enlace": "https://g5noticias.cl/2026/12/08/regiones-aportan-el-30-del-negocio-de-reale-seguros-impulsadas-por-el-dinamismo-productivo-local/",
+    "titulo": "Mercedes-Benz GLE obtiene cinco estrellas en las nuevas y más exigentes pruebas de seguridad de Euro NCAP",
+    "enlace": "https://g5noticias.cl/2026/12/08/mercedes-benz-gle-obtiene-cinco-estrellas-en-las-nuevas-y-mas-exigentes-pruebas-de-seguridad-de-euro-ncap/",
     "descripcion": "",
     "publicado": "",
     "medio": "G5",
@@ -1836,8 +1926,8 @@
     "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
   },
   {
-    "titulo": "Cinthya Vásquez, directora Escuela Gabriela Mistral de La Calera: “alumnos incorporaron los aprendizajes del programa Súper Sano de Sopraval y lo comparten en sus hogares”",
-    "enlace": "https://g5noticias.cl/2026/12/08/cinthya-vasquez-directora-escuela-gabriela-mistral-de-la-calera-alumnos-incorporaron-los-aprendizajes-del-programa-super-sano-de-sopraval-y-lo-comparten-en-sus-hogares/",
+    "titulo": "Francesca Ancarola lanza su nuevo álbum en Teatro Mauri SCD, Valparaíso",
+    "enlace": "https://g5noticias.cl/2026/12/08/francesca-ancarola-lanza-su-nuevo-album-en-teatro-mauri-scd-valparaiso/",
     "descripcion": "",
     "publicado": "",
     "medio": "G5",
@@ -1845,8 +1935,8 @@
     "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
   },
   {
-    "titulo": "Caro Salinas anuncia nueva música para el 2027 tras exitoso cierre de gira nacional",
-    "enlace": "https://g5noticias.cl/2026/12/08/caro-salinas-anuncia-nueva-musica-para-el-2027-tras-exitoso-cierre-de-gira-nacional/",
+    "titulo": "Chile en reversa. Por Alejandro Bravo, académico de la Facultad de Economía y Negocios UNAB",
+    "enlace": "https://g5noticias.cl/2026/12/08/chile-en-reversa-por-alejandro-bravo-academico-de-la-facultad-de-economia-y-negocios-unab/",
     "descripcion": "",
     "publicado": "",
     "medio": "G5",
@@ -1854,8 +1944,8 @@
     "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
   },
   {
-    "titulo": "Carabineros de Quilpué detiene a individuo que vendía por internet una consola robada",
-    "enlace": "https://g5noticias.cl/2026/12/08/carabineros-de-quilpue-detiene-a-individuo-que-vendia-por-internet-una-consola-robada/",
+    "titulo": "Río de Janeiro, Florianópolis y Buenos Aires lideran las preferencias internacionales de los chilenos para el verano 2027",
+    "enlace": "https://g5noticias.cl/2026/12/08/rio-de-janeiro-florianopolis-y-buenos-aires-lideran-las-preferencias-internacionales-de-los-chilenos-para-el-verano-2027/",
     "descripcion": "",
     "publicado": "",
     "medio": "G5",
@@ -2043,6 +2133,15 @@
     "cobertura_radio": "Punta Arenas 88.1 FM"
   },
   {
+    "titulo": "Pesar en Magallanes por el fallecimiento del ex Profesor del Liceo Industrial y ex preso político Abramor González González.",
+    "enlace": "https://www.ovejeronoticias.cl/2026/12/pesar-en-magallanes-por-el-fallecimiento-del-ex-profesor-del-liceo-industrial-y-ex-preso-politico-abramor-gonzalez-gonzalez/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "Ovejero Noticias",
+    "zona": "Punta Arenas",
+    "cobertura_radio": "Punta Arenas 88.1 FM / Puerto Natales 100.5 FM"
+  },
+  {
     "titulo": "La masacre de la Estancia La Anita: a 105 años del fusilamiento de los peones rurales chilotes en la Patagonia | Historia y Memoria",
     "enlace": "https://www.ovejeronoticias.cl/2026/12/la-masacre-de-la-estancia-la-anita-a-105-anos-del-fusilamiento-de-los-peones-rurales-chilotes-en-la-patagonia-historia-y-memoria/",
     "descripcion": "",
@@ -2115,17 +2214,8 @@
     "cobertura_radio": "Punta Arenas 88.1 FM / Puerto Natales 100.5 FM"
   },
   {
-    "titulo": "Olor similar al amoníaco o la orina genera preocupación entre los vecinos Punta Arenas",
+    "titulo": "Olor similar al amoníaco o la orina genera preocupación entre los vecinos de Punta Arenas",
     "enlace": "https://www.ovejeronoticias.cl/2026/12/olor-similar-al-amoniaco-o-la-orina-genera-preocupacion-entre-los-vecinos-punta-arenas/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "Ovejero Noticias",
-    "zona": "Punta Arenas",
-    "cobertura_radio": "Punta Arenas 88.1 FM / Puerto Natales 100.5 FM"
-  },
-  {
-    "titulo": "Restauración de histórica 1a Compañía de Bomberos de Punta Arenas fue reconocida con el Premio Aporte Urbano 2026.",
-    "enlace": "https://www.ovejeronoticias.cl/2026/12/restauracion-de-historica-1a-compania-de-bomberos-de-punta-arenas-fue-reconocida-con-el-premio-aporte-urbano-2026/",
     "descripcion": "",
     "publicado": "",
     "medio": "Ovejero Noticias",
