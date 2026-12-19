@@ -270,6 +270,33 @@
     "cobertura_radio": "Cobertura IV Región"
   },
   {
+    "titulo": "Región Coquimbo: Ceaza actualiza Alerta por altas temperaturas",
+    "enlace": "https://serenaycoquimbo.cl/region-coquimbo-ceaza-actualiza-alerta-por-altas-temperaturas/?utm_source=rss&utm_medium=rss&utm_campaign=region-coquimbo-ceaza-actualiza-alerta-por-altas-temperaturas",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "Serena y Coquimbo",
+    "zona": "IV Región",
+    "cobertura_radio": "Toda la red Coquimbo"
+  },
+  {
+    "titulo": "Dominga, Inacap y Sence invitan a los jóvenes de la región a prepararse para el mundo laboral",
+    "enlace": "https://serenaycoquimbo.cl/dominga-inacap-y-sence-invitan-a-los-jovenes-de-la-region-a-prepararse-para-el-mundo-laboral/?utm_source=rss&utm_medium=rss&utm_campaign=dominga-inacap-y-sence-invitan-a-los-jovenes-de-la-region-a-prepararse-para-el-mundo-laboral",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "Serena y Coquimbo",
+    "zona": "IV Región",
+    "cobertura_radio": "Toda la red Coquimbo"
+  },
+  {
+    "titulo": "Región Coquimbo. Hombre muere tras ser arrastrado por fuerte caudal de río",
+    "enlace": "https://serenaycoquimbo.cl/region-coquimbo-hombre-muere-tras-ser-arrastrado-por-fuerte-caudal-de-rio/?utm_source=rss&utm_medium=rss&utm_campaign=region-coquimbo-hombre-muere-tras-ser-arrastrado-por-fuerte-caudal-de-rio",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "Serena y Coquimbo",
+    "zona": "IV Región",
+    "cobertura_radio": "Toda la red Coquimbo"
+  },
+  {
     "titulo": "​Región Coquimbo. Senapred declara Alerta Temprana Preventiva por amenaza de incendios forestales",
     "enlace": "https://serenaycoquimbo.cl/region-coquimbo-senapred-declara-alerta-temprana-preventiva-por-amenaza-de-incendios-forestales/?utm_source=rss&utm_medium=rss&utm_campaign=region-coquimbo-senapred-declara-alerta-temprana-preventiva-por-amenaza-de-incendios-forestales",
     "descripcion": "",
@@ -326,33 +353,6 @@
   {
     "titulo": "En Vicuña: Detectan brote asociado al consumo de mayonesa casera y refuerzan prevención",
     "enlace": "https://serenaycoquimbo.cl/en-vicuna-detectan-brote-asociado-al-consumo-de-mayonesa-casera-y-refuerzan-prevencion/?utm_source=rss&utm_medium=rss&utm_campaign=en-vicuna-detectan-brote-asociado-al-consumo-de-mayonesa-casera-y-refuerzan-prevencion",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "Serena y Coquimbo",
-    "zona": "IV Región",
-    "cobertura_radio": "Toda la red Coquimbo"
-  },
-  {
-    "titulo": "Seremi de la Mujer e Inspira Mujer avanzan en una hoja de ruta para fortalecer la autonomía económica de las mujeres",
-    "enlace": "https://serenaycoquimbo.cl/seremi-de-la-mujer-e-inspira-mujer-avanzan-en-una-hoja-de-ruta-para-fortalecer-la-autonomia-economica-de-las-mujeres/?utm_source=rss&utm_medium=rss&utm_campaign=seremi-de-la-mujer-e-inspira-mujer-avanzan-en-una-hoja-de-ruta-para-fortalecer-la-autonomia-economica-de-las-mujeres",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "Serena y Coquimbo",
-    "zona": "IV Región",
-    "cobertura_radio": "Toda la red Coquimbo"
-  },
-  {
-    "titulo": "Ministerio del Trabajo lanza nueva Bolsa Nacional de Empleo con más de 2.700 vacantes laborales en la Región de Coquimbo",
-    "enlace": "https://serenaycoquimbo.cl/ministerio-del-trabajo-lanza-nueva-bolsa-nacional-de-empleo-con-mas-de-2-700-vacantes-laborales-en-la-region-de-coquimbo/?utm_source=rss&utm_medium=rss&utm_campaign=ministerio-del-trabajo-lanza-nueva-bolsa-nacional-de-empleo-con-mas-de-2-700-vacantes-laborales-en-la-region-de-coquimbo",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "Serena y Coquimbo",
-    "zona": "IV Región",
-    "cobertura_radio": "Toda la red Coquimbo"
-  },
-  {
-    "titulo": "Más de 90 relatos de personas mayores de la Región de Coquimbo rememoran historias de vida en el Concurso Literario Autobiográfico de SENAMA",
-    "enlace": "https://serenaycoquimbo.cl/mas-de-90-relatos-de-personas-mayores-de-la-region-de-coquimbo-rememoran-historias-de-vida-en-el-concurso-literario-autobiografico-de-senama/?utm_source=rss&utm_medium=rss&utm_campaign=mas-de-90-relatos-de-personas-mayores-de-la-region-de-coquimbo-rememoran-historias-de-vida-en-el-concurso-literario-autobiografico-de-senama",
     "descripcion": "",
     "publicado": "",
     "medio": "Serena y Coquimbo",
@@ -1863,8 +1863,8 @@
     "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
   },
   {
-    "titulo": "Santo Tomás Viña del Mar impulsa la conformación de una mesa regional para la economía de la longevidad",
-    "enlace": "https://g5noticias.cl/2026/12/18/santo-tomas-vina-del-mar-impulsa-la-conformacion-de-una-mesa-regional-para-la-economia-de-la-longevidad/",
+    "titulo": "Cuarto cambio de gabinete en nueve meses marca una semana de baja aprobación presidencial mientras que contaminación de Anglo American se toma la pauta",
+    "enlace": "https://g5noticias.cl/2026/12/19/cuarto-cambio-de-gabinete-en-nueve-meses-marca-una-semana-de-baja-aprobacion-presidencial-mientras-que-contaminacion-de-anglo-american-se-toma-la-pauta/",
     "descripcion": "",
     "publicado": "",
     "medio": "G5",
@@ -1872,8 +1872,8 @@
     "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
   },
   {
-    "titulo": "PUMA estrena nuevo formato de tiendas outlet en Latinoamérica de la mano de Patio Outlet La Calera",
-    "enlace": "https://g5noticias.cl/2026/12/18/puma-estrena-nuevo-formato-de-tiendas-outlet-en-latinoamerica-de-la-mano-de-patio-outlet-la-calera/",
+    "titulo": "Programa Ilumina de CGE y Santo Tomás certifican a 21 personas en instalaciones eléctricas Clase D en Atacama",
+    "enlace": "https://g5noticias.cl/2026/12/19/programa-ilumina-de-cge-y-santo-tomas-certifican-a-21-personas-en-instalaciones-electricas-clase-d-en-atacama/",
     "descripcion": "",
     "publicado": "",
     "medio": "G5",
@@ -1881,8 +1881,8 @@
     "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
   },
   {
-    "titulo": "Carabineros detiene a dos sujetos por robo de cable eléctrico en estación de Metro La Granja",
-    "enlace": "https://g5noticias.cl/2026/12/18/carabineros-detiene-a-dos-sujetos-por-robo-de-cable-electrico-en-estacion-de-metro-la-granja/",
+    "titulo": "Las “Felinas” de Colegio Los Leones de Quilpué se coronaron campeonas del Clausura de la LNFB tras derrotar a Sportiva Italiana",
+    "enlace": "https://g5noticias.cl/2026/12/18/las-felinas-de-colegio-los-leones-de-quilpue-se-coronaron-campeonas-del-clausura-de-la-lnfb-tras-derrotar-a-sportiva-italiana/",
     "descripcion": "",
     "publicado": "",
     "medio": "G5",
@@ -1890,8 +1890,8 @@
     "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
   },
   {
-    "titulo": "Alerta Roja en La Cruz por incendio forestal que amenaza la Población 28 de Marzo: aplican corte en Ruta 60 CH, hay 4 estructuras afectadas, 20 evacuados y vienen refuerzos desde Santiago",
-    "enlace": "https://g5noticias.cl/2026/12/18/alerta-roja-en-la-cruz-por-incendio-forestal-que-amenaza-la-poblacion-28-de-marzo/",
+    "titulo": "Ultraport Angamos realiza Cumbre del Cuidado para fortalecer la seguridad en la industria portuaria",
+    "enlace": "https://g5noticias.cl/2026/12/18/ultraport-angamos-realiza-cumbre-del-cuidado-para-fortalecer-la-seguridad-en-la-industria-portuaria/",
     "descripcion": "",
     "publicado": "",
     "medio": "G5",
@@ -1899,8 +1899,8 @@
     "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
   },
   {
-    "titulo": "Emergencia por dengue en Perú: ¿Qué riesgo corre Chile este verano?",
-    "enlace": "https://g5noticias.cl/2026/12/18/emergencia-por-dengue-en-peru-que-riesgo-corre-chile-este-verano/",
+    "titulo": "Araucanía lanza programa para impulsar la construcción industrializada de viviendas",
+    "enlace": "https://g5noticias.cl/2026/12/18/araucania-lanza-programa-para-impulsar-la-construccion-industrializada-de-viviendas/",
     "descripcion": "",
     "publicado": "",
     "medio": "G5",
@@ -1908,8 +1908,8 @@
     "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
   },
   {
-    "titulo": "Estética genital masculina: Clínica Santa María realiza primeras cirugías de aumento peneano junto a especialista norteamericano",
-    "enlace": "https://g5noticias.cl/2026/12/18/estetica-genital-masculina-clinica-santa-maria-realiza-primeras-cirugias-de-aumento-peneano-junto-a-especialista-norteamericano/",
+    "titulo": "Fundación Te Apoyamos entrega equipamiento para 58 salas sensoriales en 12 regiones de Chile",
+    "enlace": "https://g5noticias.cl/2026/12/18/fundacion-te-apoyamos-entrega-equipamiento-para-58-salas-sensoriales-en-12-regiones-de-chile/",
     "descripcion": "",
     "publicado": "",
     "medio": "G5",
@@ -1917,8 +1917,8 @@
     "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
   },
   {
-    "titulo": "Sernac lanza cotizador de fin de año: cuenta con más de 120 mil registros de precios de todo el país",
-    "enlace": "https://g5noticias.cl/2026/12/18/sernac-lanza-cotizador-de-fin-de-ano-cuenta-con-mas-de-120-mil-registros-de-precios-de-todo-el-pais/",
+    "titulo": "Estudiantes USM crean aplicación que promueve el consumo responsable de agua y electricidad en los hogares",
+    "enlace": "https://g5noticias.cl/2026/12/18/estudiantes-usm-crean-aplicacion-que-promueve-el-consumo-responsable-de-agua-y-electricidad-en-los-hogares/",
     "descripcion": "",
     "publicado": "",
     "medio": "G5",
@@ -1926,8 +1926,8 @@
     "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
   },
   {
-    "titulo": "Cotizaciones financian el 55% de los beneficios del Seguro Social y la brecha de género baja apenas un punto",
-    "enlace": "https://g5noticias.cl/2026/12/18/cotizaciones-financian-el-55-de-los-beneficios-del-seguro-social-y-la-brecha-de-genero-baja-apenas-un-punto/",
+    "titulo": "Tornados en Chile: ¿están preparadas las ciudades para enfrentar fenómenos de viento extremo?",
+    "enlace": "https://g5noticias.cl/2026/12/18/tornados-en-chile-estan-preparadas-las-ciudades-para-enfrentar-fenomenos-de-viento-extremo/",
     "descripcion": "",
     "publicado": "",
     "medio": "G5",
@@ -1935,8 +1935,8 @@
     "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
   },
   {
-    "titulo": "Congreso Futuro 2027 presenta su programación con 130 expositores de 20 países y una nueva plataforma de participación ciudadana",
-    "enlace": "https://g5noticias.cl/2026/12/18/congreso-futuro-2027-presenta-su-programacion-con-130-expositores-de-20-paises-y-una-nueva-plataforma-de-participacion-ciudadana/",
+    "titulo": "SINOTRUK: un primer año de experiencias y nuevos desafíos para crecer en el segmento de las pick-ups",
+    "enlace": "https://g5noticias.cl/2026/12/18/sinotruk-un-primer-ano-de-experiencias-y-nuevos-desafios-para-crecer-en-el-segmento-de-las-pick-ups/",
     "descripcion": "",
     "publicado": "",
     "medio": "G5",
@@ -1944,8 +1944,8 @@
     "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
   },
   {
-    "titulo": "Santiago en 100 Palabras abrió su convocatoria XXVI en un Paseo Bulnes lleno de historias y máquinas de escribir",
-    "enlace": "https://g5noticias.cl/2026/12/18/santiago-en-100-palabras-abrio-su-convocatoria-xxvi-en-un-paseo-bulnes-lleno-de-historias-y-maquinas-de-escribir/",
+    "titulo": "Patrullaje preventivo permitió detener a dos sujetos por porte de droga y armamento",
+    "enlace": "https://g5noticias.cl/2026/12/18/patrullaje-preventivo-permitio-detener-a-dos-sujetos-por-porte-de-droga-y-armamento/",
     "descripcion": "",
     "publicado": "",
     "medio": "G5",
@@ -2241,6 +2241,15 @@
     "cobertura_radio": "Punta Arenas 88.1 FM / Puerto Natales 100.5 FM"
   },
   {
+    "titulo": "INACAP Punta Arenas reunió a más de 70 exalumnos en un encuentro que conectó generaciones, reconoció trayectorias e impulsó nuevas oportunidades",
+    "enlace": "https://www.ovejeronoticias.cl/2026/12/inacap-punta-arenas-reunio-a-mas-de-70-exalumnos-en-un-encuentro-que-conecto-generaciones-reconocio-trayectorias-e-impulso-nuevas-oportunidades/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "Ovejero Noticias",
+    "zona": "Punta Arenas",
+    "cobertura_radio": "Punta Arenas 88.1 FM / Puerto Natales 100.5 FM"
+  },
+  {
     "titulo": "OS9 detuvo a tres adolescentes por robo en la casa del cónsul de Croacia en Punta Arenas",
     "enlace": "https://www.ovejeronoticias.cl/2026/12/os9-detuvo-a-tres-adolescentes-por-robo-en-la-casa-del-consul-de-croacia-en-punta-arenas/",
     "descripcion": "",
@@ -2297,15 +2306,6 @@
   {
     "titulo": "Kast concreta su cuarto cambio de gabinete y refuerza presencia de Chile Vamos en el Gobierno",
     "enlace": "https://www.ovejeronoticias.cl/2026/12/kast-concreta-su-cuarto-cambio-de-gabinete-y-refuerza-presencia-de-chile-vamos-en-el-gobierno/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "Ovejero Noticias",
-    "zona": "Punta Arenas",
-    "cobertura_radio": "Punta Arenas 88.1 FM / Puerto Natales 100.5 FM"
-  },
-  {
-    "titulo": "Empresarios advierten pérdida de dinamismo económico y mantienen cautela frente a las perspectivas de Magallanes para 2027.",
-    "enlace": "https://www.ovejeronoticias.cl/2026/12/empresarios-advierten-perdida-de-dinamismo-economico-y-mantienen-cautela-frente-a-las-perspectivas-de-magallanes-para-2027/",
     "descripcion": "",
     "publicado": "",
     "medio": "Ovejero Noticias",
