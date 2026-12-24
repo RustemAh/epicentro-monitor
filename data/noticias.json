@@ -1,5 +1,23 @@
 [
   {
+    "titulo": "Coquimbo despedirá el 2026 con fiestas en Peñuelas y Tongoy",
+    "enlace": "https://www.elcoquimbano.cl/2026/12/24/coquimbo-despedira-el-2026-con-fiestas-en-penuelas-y-tongoy/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "El Coquimbano",
+    "zona": "IV Región",
+    "cobertura_radio": "Toda la red Coquimbo"
+  },
+  {
+    "titulo": "Escuelas de Verano 2027 en Coquimbo abren matrículas en Tierras Blancas, Guanaqueros y Tongoy",
+    "enlace": "https://www.elcoquimbano.cl/2026/12/24/escuelas-de-verano-2027-en-coquimbo-abren-matriculas-en-tierras-blancas-guanaqueros-y-tongoy/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "El Coquimbano",
+    "zona": "IV Región",
+    "cobertura_radio": "Toda la red Coquimbo"
+  },
+  {
     "titulo": "Surfestival llega a Coquimbo con festival de música, surf y cultura que marcará el Verano 2027",
     "enlace": "https://www.elcoquimbano.cl/2026/12/23/surfestival-llega-a-coquimbo-con-festival-de-musica-surf-y-cultura-que-marcara-el-verano-2027/",
     "descripcion": "",
@@ -72,22 +90,22 @@
     "cobertura_radio": "Toda la red Coquimbo"
   },
   {
-    "titulo": "Seed se corona en el 6° Festival de la Canción Escolar Chango Rock 2026",
-    "enlace": "https://www.elcoquimbano.cl/2026/12/18/seed-se-corona-en-el-6-festival-de-la-cancion-escolar-chango-rock-2026/",
+    "titulo": "JJCC instala lienzo ‘Regalos de Kast para Chile’ en malls de La Serena y Coquimbo",
+    "enlace": "https://www.elserenense.cl/comunales/2026/12/24/jjcc-instala-lienzo-regalos-de-kast-para-chile-en-malls-de-la-serena-y-coquimbo/",
     "descripcion": "",
     "publicado": "",
-    "medio": "El Coquimbano",
-    "zona": "IV Región",
-    "cobertura_radio": "Toda la red Coquimbo"
+    "medio": "El Serenense",
+    "zona": "La Serena",
+    "cobertura_radio": "Cobertura IV Región"
   },
   {
-    "titulo": "Feria Navideña de Tierras Blancas reúne a 200 emprendedores locales",
-    "enlace": "https://www.elcoquimbano.cl/2026/12/18/feria-navidena-de-tierras-blancas-reune-a-200-emprendedores-locales/",
+    "titulo": "Tía Rica ofrece histórico precio del gramo de oro: alcanza los $30 mil en sucursal de La Serena",
+    "enlace": "https://www.elserenense.cl/tendencias/2026/12/24/tia-rica-ofrece-historico-precio-del-gramo-de-oro-alcanza-los-30-mil-en-sucursal-de-la-serena/",
     "descripcion": "",
     "publicado": "",
-    "medio": "El Coquimbano",
-    "zona": "IV Región",
-    "cobertura_radio": "Toda la red Coquimbo"
+    "medio": "El Serenense",
+    "zona": "La Serena",
+    "cobertura_radio": "Cobertura IV Región"
   },
   {
     "titulo": "Expertos internacionales destacan la cultura y creatividad como motores del desarrollo regional",
@@ -162,20 +180,74 @@
     "cobertura_radio": "Cobertura IV Región"
   },
   {
-    "titulo": "Escuela de Coanil en La Serena impulsa la inclusión laboral de jóvenes a través de prácticas y alianzas con empresas",
-    "enlace": "https://www.elserenense.cl/comunales/2026/12/18/escuela-de-coanil-en-la-serena-impulsa-la-inclusion-laboral-de-jovenes-a-traves-de-practicas-y-alianzas-con-empresas/",
+    "titulo": "SAG Coquimbo finaliza dos nuevas campañas de Mosca de la Fruta en Monte Patria",
+    "enlace": "https://laserenaonline.cl/2026/12/24/sag-coquimbo-finaliza-dos-nuevas-campanas-de-mosca-de-la-fruta-en-monte-patria/",
     "descripcion": "",
     "publicado": "",
-    "medio": "El Serenense",
+    "medio": "La Serena Online",
     "zona": "La Serena",
     "cobertura_radio": "Cobertura IV Región"
   },
   {
-    "titulo": "Colegio Javiera Carrera forma a 35 estudiantes como mediadoras de convivencia escolar",
-    "enlace": "https://www.elserenense.cl/educacion/2026/12/17/colegio-javiera-carrera-forma-a-35-estudiantes-como-mediadoras-de-convivencia-escolar/",
+    "titulo": "Atención primaria de salud en La Serena confirma funcionamiento de sus centros en Navidad",
+    "enlace": "https://laserenaonline.cl/2026/12/24/atencion-primaria-de-salud-en-la-serena-confirma-funcionamiento-de-sus-centros-en-navidad/",
     "descripcion": "",
     "publicado": "",
-    "medio": "El Serenense",
+    "medio": "La Serena Online",
+    "zona": "La Serena",
+    "cobertura_radio": "Cobertura IV Región"
+  },
+  {
+    "titulo": "Ovalle y Monte Patria unen fuerzas en el Lanzamiento de Verano 2027 para potenciar la Provincia del Limarí",
+    "enlace": "https://laserenaonline.cl/2026/12/24/ovalle-y-monte-patria-unen-fuerzas-en-el-lanzamiento-de-verano-2027-para-potenciar-la-provincia-del-limari/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "La Serena Online",
+    "zona": "La Serena",
+    "cobertura_radio": "Cobertura IV Región"
+  },
+  {
+    "titulo": "Andacollo refuerza la seguridad para vivir una Fiesta Grande tranquila y en familia",
+    "enlace": "https://laserenaonline.cl/2026/12/24/andacollo-refuerza-la-seguridad-para-vivir-una-fiesta-grande-tranquila-y-en-familia/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "La Serena Online",
+    "zona": "La Serena",
+    "cobertura_radio": "Cobertura IV Región"
+  },
+  {
+    "titulo": "Bono Extraordinario de Apoyo a la Niñez beneficiará a 141 mil niños, niñas y adolescentes de la Región de Coquimbo",
+    "enlace": "https://laserenaonline.cl/2026/12/24/bono-extraordinario-de-apoyo-a-la-ninez-beneficiara-a-141-mil-ninos-ninas-y-adolescentes-de-la-region-de-coquimbo/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "La Serena Online",
+    "zona": "La Serena",
+    "cobertura_radio": "Cobertura IV Región"
+  },
+  {
+    "titulo": "Vecinos de Vicuña modernizan sede social e instalan sistema de riego gracias al fondo concursable de Aguas del Valle",
+    "enlace": "https://laserenaonline.cl/2026/12/24/vecinos-de-vicuna-modernizan-sede-social-e-instalan-sistema-de-riego-gracias-al-fondo-concursable-de-aguas-del-valle/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "La Serena Online",
+    "zona": "La Serena",
+    "cobertura_radio": "Cobertura IV Región"
+  },
+  {
+    "titulo": "PDI desarticula punto de microtráfico de drogas en Puertas del Mar de La Serena",
+    "enlace": "https://laserenaonline.cl/2026/12/24/pdi-desarticula-punto-de-microtrafico-de-drogas-en-puertas-del-mar-de-la-serena/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "La Serena Online",
+    "zona": "La Serena",
+    "cobertura_radio": "Cobertura IV Región"
+  },
+  {
+    "titulo": "El tiempo hoy 24 de diciembre para la Región de Coquimbo",
+    "enlace": "https://laserenaonline.cl/2026/12/24/el-tiempo-hoy-24-de-diciembre-para-la-region-de-coquimbo/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "La Serena Online",
     "zona": "La Serena",
     "cobertura_radio": "Cobertura IV Región"
   },
@@ -191,78 +263,6 @@
   {
     "titulo": "COGRID provincial coordina acciones de fiscalización ante denuncias por mortandad de peces en Cuncumén",
     "enlace": "https://laserenaonline.cl/2026/12/23/cogrid-provincial-coordina-acciones-de-fiscalizacion-ante-denuncias-por-mortandad-de-peces-en-cuncumen/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "La Serena Online",
-    "zona": "La Serena",
-    "cobertura_radio": "Cobertura IV Región"
-  },
-  {
-    "titulo": "CEAZA mantiene la alerta meteorológica por altas temperaturas en la Región de Coquimbo",
-    "enlace": "https://laserenaonline.cl/2026/12/23/ceaza-mantiene-la-alerta-meteorologica-por-altas-temperaturas-en-la-region-de-coquimbo/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "La Serena Online",
-    "zona": "La Serena",
-    "cobertura_radio": "Cobertura IV Región"
-  },
-  {
-    "titulo": "GORE Coquimbo entrega tres camionetas 0 km para fortalecer la seguridad en Salamanca",
-    "enlace": "https://laserenaonline.cl/2026/12/23/gore-coquimbo-entrega-tres-camionetas-0-km-para-fortalecer-la-seguridad-en-salamanca/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "La Serena Online",
-    "zona": "La Serena",
-    "cobertura_radio": "Cobertura IV Región"
-  },
-  {
-    "titulo": "Cómo se comprueba el barajado en el poker online",
-    "enlace": "https://laserenaonline.cl/2026/12/23/como-se-comprueba-el-barajado-en-el-poker-online/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "La Serena Online",
-    "zona": "La Serena",
-    "cobertura_radio": "Cobertura IV Región"
-  },
-  {
-    "titulo": "Programa Calle reconoce a 10 personas de la comuna de Coquimbo por avances en educación y capacitación laboral",
-    "enlace": "https://laserenaonline.cl/2026/12/23/programa-calle-reconoce-a-10-personas-de-la-comuna-de-coquimbo-por-avances-en-educacion-y-capacitacion-laboral/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "La Serena Online",
-    "zona": "La Serena",
-    "cobertura_radio": "Cobertura IV Región"
-  },
-  {
-    "titulo": "Delegado Víctor Pino lideró sesión de Mesa Técnica Regional por deshielos",
-    "enlace": "https://laserenaonline.cl/2026/12/23/delegado-victor-pino-lidero-sesion-de-mesa-tecnica-regional-por-deshielos/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "La Serena Online",
-    "zona": "La Serena",
-    "cobertura_radio": "Cobertura IV Región"
-  },
-  {
-    "titulo": "Con muestra de cuentacuentos y villancicos Seremi de Salud y Cultura llevan la celebración navideña a pacientes pediátricos del Hospital de La Serena",
-    "enlace": "https://laserenaonline.cl/2026/12/23/con-muestra-de-cuentacuentos-y-villancicos-seremi-de-salud-y-cultura-llevan-la-celebracion-navidena-a-pacientes-pediatricos-del-hospital-de-la-serena/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "La Serena Online",
-    "zona": "La Serena",
-    "cobertura_radio": "Cobertura IV Región"
-  },
-  {
-    "titulo": "Coordinación entre inspectores municipales y Central de Cámaras de DISEP permitió detener en flagrancia a sujeto por presunto robo en Coquimbo",
-    "enlace": "https://laserenaonline.cl/2026/12/23/coordinacion-entre-inspectores-municipales-y-central-de-camaras-de-disep-permitio-detener-en-flagrancia-a-sujeto-por-presunto-robo-en-coquimbo/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "La Serena Online",
-    "zona": "La Serena",
-    "cobertura_radio": "Cobertura IV Región"
-  },
-  {
-    "titulo": "Aumentan fiscalizaciones a buses y rutas previo a fines de semanas largos de Navidad y Año Nuevo",
-    "enlace": "https://laserenaonline.cl/2026/12/23/aumentan-fiscalizaciones-a-buses-y-rutas-previo-a-fines-de-semanas-largos-de-navidad-y-ano-nuevo/",
     "descripcion": "",
     "publicado": "",
     "medio": "La Serena Online",
@@ -360,6 +360,15 @@
     "cobertura_radio": "Toda la red Coquimbo"
   },
   {
+    "titulo": "Seremi del Trabajo presenta al ministro Diego Schalper los avances de Empleo 360 y desafíos laborales de Coquimbo",
+    "enlace": "https://regiondecoquimbo.cl/2026/12/24/seremi-del-trabajo-presenta-al-ministro-diego-schalper-los-avances-de-empleo-360-y-desafios-laborales-de-coquimbo/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "Región de Coquimbo",
+    "zona": "IV Región",
+    "cobertura_radio": "Toda la red Coquimbo"
+  },
+  {
     "titulo": "Seremi del Trabajo llama a respetar feriados irrenunciables del comercio durante Navidad y Año Nuevo",
     "enlace": "https://regiondecoquimbo.cl/2026/12/23/seremi-del-trabajo-llama-a-respetar-feriados-irrenunciables-del-comercio-durante-navidad-y-ano-nuevo/",
     "descripcion": "",
@@ -441,13 +450,49 @@
     "cobertura_radio": "Toda la red Coquimbo"
   },
   {
-    "titulo": "Últimos días para acceder a la exención del 100% de contribuciones para adultos mayores: plazo vence el 31 de diciembre",
-    "enlace": "https://regiondecoquimbo.cl/2026/12/23/ultimos-dias-para-acceder-a-la-exencion-del-100-de-contribuciones-para-adultos-mayores-plazo-vence-el-31-de-diciembre/",
+    "titulo": "Feriados irrenunciables de Navidad y Año Nuevo: quiénes pueden trabajar y cómo operan los descansos compensatorios",
+    "enlace": "https://ovallehoy.cl/feriados-irrenunciables-de-navidad-y-ano-nuevo-quienes-pueden-trabajar-y-como-operan-los-descansos-compensatorios/",
     "descripcion": "",
     "publicado": "",
-    "medio": "Región de Coquimbo",
-    "zona": "IV Región",
-    "cobertura_radio": "Toda la red Coquimbo"
+    "medio": "Ovalle Hoy",
+    "zona": "Ovalle / Limarí",
+    "cobertura_radio": "Monte Patria 96.3 FM"
+  },
+  {
+    "titulo": "Conjuntos habitacionales Santa Elena y Mejor Vida suman 280 viviendas en ejecución en Ovalle",
+    "enlace": "https://ovallehoy.cl/conjuntos-habitacionales-santa-elena-y-mejor-vida-suman-280-viviendas-en-ejecucion-en-ovalle/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "Ovalle Hoy",
+    "zona": "Ovalle / Limarí",
+    "cobertura_radio": "Monte Patria 96.3 FM"
+  },
+  {
+    "titulo": "Navidad con un toque dulce y saludable: recetas para compartir en familia",
+    "enlace": "https://ovallehoy.cl/navidad-con-un-toque-dulce-y-saludable-recetas-para-compartir-en-familia/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "Ovalle Hoy",
+    "zona": "Ovalle / Limarí",
+    "cobertura_radio": "Monte Patria 96.3 FM"
+  },
+  {
+    "titulo": "Encuesta Data Influye: 69% considera que Jorge Quiroz tiene mayor influencia en las decisiones presidenciales",
+    "enlace": "https://ovallehoy.cl/encuesta-data-influye-69-considera-que-jorge-quiroz-tiene-mayor-influencia-en-las-decisiones-presidenciales/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "Ovalle Hoy",
+    "zona": "Ovalle / Limarí",
+    "cobertura_radio": "Monte Patria 96.3 FM"
+  },
+  {
+    "titulo": "ObituarioHOY del jueves 24 de diciembre",
+    "enlace": "https://ovallehoy.cl/obituariohoy-del-jueves-24-de-diciembre/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "Ovalle Hoy",
+    "zona": "Ovalle / Limarí",
+    "cobertura_radio": "Monte Patria 96.3 FM"
   },
   {
     "titulo": "INACAP La Serena fortalece la preparación de Bomberos ante nuevos desafíos tecnológicos",
@@ -495,48 +540,21 @@
     "cobertura_radio": "Monte Patria 96.3 FM"
   },
   {
-    "titulo": "Plazo vence el 31 de diciembre: casi 4.500 adultos mayores solicitaron exención del 100% de contribuciones",
-    "enlace": "https://ovallehoy.cl/plazo-vence-el-31-de-diciembre-casi-4-500-adultos-mayores-solicitaron-exencion-del-100-de-contribuciones/",
+    "titulo": "Monte Patria invita a descubrir experiencias de naturaleza, cultura pisquera y tradiciones del Valle del Limarí",
+    "enlace": "https://www.elmontepatrino.cl/2026/12/24/monte-patria-invita-a-descubrir-experiencias-de-naturaleza-cultura-pisquera-y-tradiciones-del-valle-del-limari/",
     "descripcion": "",
     "publicado": "",
-    "medio": "Ovalle Hoy",
-    "zona": "Ovalle / Limarí",
+    "medio": "El Montepatrino",
+    "zona": "Monte Patria",
     "cobertura_radio": "Monte Patria 96.3 FM"
   },
   {
-    "titulo": "ObituarioHOY del martes 22 de diciembre",
-    "enlace": "https://ovallehoy.cl/obituariohoy-del-martes-22-de-diciembre/",
+    "titulo": "Realizan tradicional fiesta navideña para niños y niñas en CESFAM El Palqui",
+    "enlace": "https://www.elmontepatrino.cl/2026/12/24/realizan-tradicional-fiesta-navidena-para-ninos-y-ninas-en-cesfam-el-palqui/",
     "descripcion": "",
     "publicado": "",
-    "medio": "Ovalle Hoy",
-    "zona": "Ovalle / Limarí",
-    "cobertura_radio": "Monte Patria 96.3 FM"
-  },
-  {
-    "titulo": "EXTRACTO DE REMATE",
-    "enlace": "https://ovallehoy.cl/extracto-de-remate-3/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "Ovalle Hoy",
-    "zona": "Ovalle / Limarí",
-    "cobertura_radio": "Monte Patria 96.3 FM"
-  },
-  {
-    "titulo": "Mercado Municipal, Feria Modelo y espacios turísticos de Ovalle anuncian horarios para las festividades",
-    "enlace": "https://ovallehoy.cl/mercado-municipal-feria-modelo-y-espacios-turisticos-de-ovalle-anuncian-horarios-para-las-festividades/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "Ovalle Hoy",
-    "zona": "Ovalle / Limarí",
-    "cobertura_radio": "Monte Patria 96.3 FM"
-  },
-  {
-    "titulo": "Conoce el pronóstico de temperaturas para este verano con El Niño más intenso del último siglo",
-    "enlace": "https://ovallehoy.cl/conoce-el-pronostico-de-temperaturas-para-este-verano-con-el-nino-mas-intenso-del-ultimo-siglo/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "Ovalle Hoy",
-    "zona": "Ovalle / Limarí",
+    "medio": "El Montepatrino",
+    "zona": "Monte Patria",
     "cobertura_radio": "Monte Patria 96.3 FM"
   },
   {
@@ -605,24 +623,6 @@
   {
     "titulo": "Monte Patria conoce anteproyecto de su nuevo liceo en medio de ajustes presupuestarios",
     "enlace": "https://www.elmontepatrino.cl/2026/12/17/monte-patria-conoce-anteproyecto-de-su-nuevo-liceo-en-medio-de-ajustes-presupuestarios/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "El Montepatrino",
-    "zona": "Monte Patria",
-    "cobertura_radio": "Monte Patria 96.3 FM"
-  },
-  {
-    "titulo": "Cristian Herrera saca un 4,7 en la consulta ciudadana de El Montepatrino: el 56% aprueba su gestión",
-    "enlace": "https://www.elmontepatrino.cl/2026/12/16/cristian-herrera-saca-un-47-en-la-consulta-ciudadana-de-el-montepatrino-el-56-aprueba-su-gestion/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "El Montepatrino",
-    "zona": "Monte Patria",
-    "cobertura_radio": "Monte Patria 96.3 FM"
-  },
-  {
-    "titulo": "Modo Empleo: 15 mujeres de Monte Patria reciben recursos para fortalecer sus emprendimientos",
-    "enlace": "https://www.elmontepatrino.cl/2026/12/15/modo-empleo-15-mujeres-de-monte-patria-reciben-recursos-para-fortalecer-sus-emprendimientos/",
     "descripcion": "",
     "publicado": "",
     "medio": "El Montepatrino",
@@ -720,6 +720,24 @@
     "cobertura_radio": "Monte Patria 96.3 FM"
   },
   {
+    "titulo": "Fiscal jefe de Illapel integrará equipo contra delitos ambientales que investigará el caso Los Bronces",
+    "enlace": "https://illapelchile.cl/actualidad/fiscal-jefe-de-illapel-integrara-equipo-contra-delitos-ambientales-que-investigara-el-caso-los-bronces/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "El Diario de Illapel",
+    "zona": "Illapel",
+    "cobertura_radio": "Illapel 101.1 FM"
+  },
+  {
+    "titulo": "Firman contrato para construir 213 departamentos en la segunda etapa del proyecto Sol del Valle en Illapel",
+    "enlace": "https://illapelchile.cl/social/firman-contrato-para-construir-213-departamentos-en-la-segunda-etapa-del-proyecto-sol-del-valle-en-illapel/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "El Diario de Illapel",
+    "zona": "Illapel",
+    "cobertura_radio": "Illapel 101.1 FM"
+  },
+  {
     "titulo": "A propósito de la crisis en el río Mapocho: alcalde de Illapel oficia a la SMA por Minera Tres Valles y pide análisis de agua",
     "enlace": "https://illapelchile.cl/actualidad/a-proposito-de-la-crisis-en-el-rio-mapocho-alcalde-de-illapel-oficia-a-la-sma-por-minera-tres-valles-y-pide-analisis-de-agua/",
     "descripcion": "",
@@ -785,24 +803,6 @@
   {
     "titulo": "Prevención de emergencias: Illapel identifica 24 sectores para labores de limpieza y protección",
     "enlace": "https://illapelchile.cl/actualidad/prevencion-de-emergencias-illapel-identifica-24-sectores-para-labores-de-limpieza-y-proteccion/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "El Diario de Illapel",
-    "zona": "Illapel",
-    "cobertura_radio": "Illapel 101.1 FM"
-  },
-  {
-    "titulo": "Fiscalía revela nuevos antecedentes de estafa del “boleto millonario”: adulto mayor perdió $30 millones en Illapel",
-    "enlace": "https://illapelchile.cl/policial/fiscalia-revela-nuevos-antecedentes-de-estafa-del-boleto-millonario-adulto-mayor-perdio-30-millones-en-illapel/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "El Diario de Illapel",
-    "zona": "Illapel",
-    "cobertura_radio": "Illapel 101.1 FM"
-  },
-  {
-    "titulo": "Vialidad renovará puente de Limáhuida ante aumento del tránsito por cierre del Puente Fiscal de Salamanca",
-    "enlace": "https://illapelchile.cl/actualidad/vialidad-renovara-puente-de-limahuida-ante-aumento-del-transito-por-cierre-del-puente-fiscal-de-salamanca/",
     "descripcion": "",
     "publicado": "",
     "medio": "El Diario de Illapel",
@@ -1008,6 +1008,24 @@
     "cobertura_radio": "Salamanca 88.3 FM / Cuncumén 88.3 FM"
   },
   {
+    "titulo": "Anuncian los artistas que recibirán el Año Nuevo 2027 en Los Vilos, Pichidangui y Caimanes",
+    "enlace": "https://losviloschile.cl/actualidad/anuncian-los-artistas-que-recibiran-el-ano-nuevo-2027-en-los-vilos-pichidangui-y-caimanes/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "Diario de Los Vilos",
+    "zona": "Los Vilos",
+    "cobertura_radio": "Los Vilos 98.5 FM"
+  },
+  {
+    "titulo": "Organizaciones de Los Vilos celebran ocho años de trabajo comunitario junto a Minera Los Pelambres",
+    "enlace": "https://losviloschile.cl/lospelambres/organizaciones-de-los-vilos-celebran-ocho-anos-de-trabajo-comunitario-junto-a-minera-los-pelambres/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "Diario de Los Vilos",
+    "zona": "Los Vilos",
+    "cobertura_radio": "Los Vilos 98.5 FM"
+  },
+  {
     "titulo": "Zúmbale Primo reunió a miles de personas en el cierre del aniversario 169 de Los Vilos",
     "enlace": "https://losviloschile.cl/actualidad/zumbale-primo-reunio-a-miles-de-personas-en-el-cierre-del-aniversario-169-de-los-vilos/",
     "descripcion": "",
@@ -1080,20 +1098,11 @@
     "cobertura_radio": "Los Vilos 98.5 FM"
   },
   {
-    "titulo": "Oficina Móvil de Bienes Nacionales atenderá en Canela y Los Vilos durante sus últimas jornadas del año",
-    "enlace": "https://losviloschile.cl/actualidad/oficina-movil-de-bienes-nacionales-atendera-en-canela-y-los-vilos-durante-sus-ultimas-jornadas-del-ano/",
+    "titulo": "Solicitan reactivar juicio ambiental contra Minera Los Pelambres por presunta contaminación en Choapa Viejo",
+    "enlace": "https://www.davidnoticias.cl/solicitan-reactivar-juicio-ambiental-contra-minera-los-pelambres-por-presunta-contaminacion-en-choapa-viejo/",
     "descripcion": "",
     "publicado": "",
-    "medio": "Diario de Los Vilos",
-    "zona": "Los Vilos",
-    "cobertura_radio": "Los Vilos 98.5 FM"
-  },
-  {
-    "titulo": "Proyecto de desalación con energía de las olas y del sol registra avances en Pichidangui",
-    "enlace": "https://losviloschile.cl/actualidad/proyecto-de-desalacion-con-energia-de-las-olas-y-del-sol-registra-avances-en-pichidangui/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "Diario de Los Vilos",
+    "medio": "David Noticias",
     "zona": "Los Vilos",
     "cobertura_radio": "Los Vilos 98.5 FM"
   },
@@ -1179,13 +1188,22 @@
     "cobertura_radio": "Los Vilos 98.5 FM"
   },
   {
-    "titulo": "Gobierno declara zona afectada por catástrofe debido a fenómeno de El Niño en regiones de Arica, Tarapacá, Antofagasta, Atacama y Coquimbo",
-    "enlace": "https://www.davidnoticias.cl/gobierno-declara-zona-afectada-por-catastrofe-debido-a-fenomeno-de-el-nino-en-regiones-de-arica-tarapaca-antofagasta-atacama-y-coquimbo/",
+    "titulo": "Miles de peregrinos y 130 bailes religiosos abren la Fiesta Grande de Andacollo 2026",
+    "enlace": "https://www.elandacollino.cl/2026/12/24/miles-de-peregrinos-y-130-bailes-religiosos-abren-la-fiesta-grande-de-andacollo-2026/",
     "descripcion": "",
     "publicado": "",
-    "medio": "David Noticias",
-    "zona": "Los Vilos",
-    "cobertura_radio": "Los Vilos 98.5 FM"
+    "medio": "El Andacollino",
+    "zona": "Andacollo",
+    "cobertura_radio": "Cobertura IV Región"
+  },
+  {
+    "titulo": "Andacollo celebra 135 años con desfile comunal y show de Los Gatos Buenos",
+    "enlace": "https://www.elandacollino.cl/2026/12/24/andacollo-celebra-135-anos-con-desfile-comunal-y-show-de-los-gatos-buenos/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "El Andacollino",
+    "zona": "Andacollo",
+    "cobertura_radio": "Cobertura IV Región"
   },
   {
     "titulo": "¿Por qué miles de personas peregrinan a Andacollo? Profesor explica la tradición a 125 años de la coronación de la Virgen",
@@ -1253,24 +1271,6 @@
   {
     "titulo": "Juan Carlos Alfaro saca un 3,9 en la consulta ciudadana de El Andacollino: el 54% desaprueba su gestión",
     "enlace": "https://www.elandacollino.cl/2026/12/16/juan-carlos-alfaro-saca-un-39-en-la-consulta-ciudadana-de-el-andacollino-el-54-desaprueba-su-gestion/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "El Andacollino",
-    "zona": "Andacollo",
-    "cobertura_radio": "Cobertura IV Región"
-  },
-  {
-    "titulo": "Andacollo vivió jornada recreativa navideña en el marco de su próximo 135° aniversario comunal",
-    "enlace": "https://www.elandacollino.cl/2026/12/15/andacollo-vivio-jornada-recreativa-navidena-en-el-marco-de-su-proximo-135-aniversario-comunal/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "El Andacollino",
-    "zona": "Andacollo",
-    "cobertura_radio": "Cobertura IV Región"
-  },
-  {
-    "titulo": "Sala Multisensorial Inclu@rte cierra 2026 con 35 niños atendidos y un 86% de avances terapéuticos",
-    "enlace": "https://www.elandacollino.cl/2026/12/14/sala-multisensorial-inclurte-cierra-2026-con-35-ninos-atendidos-y-un-86-de-avances-terapeuticos/",
     "descripcion": "",
     "publicado": "",
     "medio": "El Andacollino",
@@ -1548,8 +1548,8 @@
     "cobertura_radio": "Huasco - Freirina 97.1 FM"
   },
   {
-    "titulo": "Sernageomin dispone clausura temporal de la función productiva de Los Bronces tras incumplimientos de Anglo American",
-    "enlace": "https://www.nostalgica.cl/sernageomin-dispone-clausura-temporal-de-lafuncion-productiva-de-los-bronces-trasincumplimientos-de-anglo-american/?utm_source=rss&utm_medium=rss&utm_campaign=sernageomin-dispone-clausura-temporal-de-lafuncion-productiva-de-los-bronces-trasincumplimientos-de-anglo-american",
+    "titulo": "Conmoción en vípsera de Navidad en Iquique: niña de dos años murió tras presentar cuadro severo de desnutrición",
+    "enlace": "https://www.nostalgica.cl/conmocion-en-vipsera-de-navidad-en-iquique-nina-de-dos-anos-murio-tras-presentar-cuadro-severo-de-desnutricion/?utm_source=rss&utm_medium=rss&utm_campaign=conmocion-en-vipsera-de-navidad-en-iquique-nina-de-dos-anos-murio-tras-presentar-cuadro-severo-de-desnutricion",
     "descripcion": "",
     "publicado": "",
     "medio": "Nostalgica",
@@ -1557,8 +1557,8 @@
     "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
   },
   {
-    "titulo": "Entre archivos y memorias: estudiantes dan vida al primer museo escolar de Atacama",
-    "enlace": "https://www.nostalgica.cl/entre-archivos-y-memorias-estudiantes-dan-vida-al-primer-museo-escolar-de-atacama/?utm_source=rss&utm_medium=rss&utm_campaign=entre-archivos-y-memorias-estudiantes-dan-vida-al-primer-museo-escolar-de-atacama",
+    "titulo": "Agotamiento: cómo reconocer sus señales y qué hacer cuando descansar ya no es suficiente",
+    "enlace": "https://www.nostalgica.cl/agotamiento-como-reconocer-sus-senales-y-que-hacer-cuando-descansar-ya-no-es-suficiente/?utm_source=rss&utm_medium=rss&utm_campaign=agotamiento-como-reconocer-sus-senales-y-que-hacer-cuando-descansar-ya-no-es-suficiente",
     "descripcion": "",
     "publicado": "",
     "medio": "Nostalgica",
@@ -1566,8 +1566,8 @@
     "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
   },
   {
-    "titulo": "Nicaragua excarcela a otros 2.000 reos comunes, con lo que totalizan 11.900 liberados este 2026",
-    "enlace": "https://www.nostalgica.cl/nicaragua-excarcela-a-otros-2-000-reos-comunes-con-lo-que-totalizan-11-900-liberados-este-2026/?utm_source=rss&utm_medium=rss&utm_campaign=nicaragua-excarcela-a-otros-2-000-reos-comunes-con-lo-que-totalizan-11-900-liberados-este-2026",
+    "titulo": "Gobierno anuncia querella contra Anglo American por Ley de Seguridad del Estado: “Todo este desastre ambiental es su culpa”",
+    "enlace": "https://www.nostalgica.cl/gobierno-anuncia-querella-contra-anglo-american-por-ley-de-seguridad-del-estado-todo-este-desastre-ambiental-es-su-culpa/?utm_source=rss&utm_medium=rss&utm_campaign=gobierno-anuncia-querella-contra-anglo-american-por-ley-de-seguridad-del-estado-todo-este-desastre-ambiental-es-su-culpa",
     "descripcion": "",
     "publicado": "",
     "medio": "Nostalgica",
@@ -1575,8 +1575,8 @@
     "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
   },
   {
-    "titulo": "Gobierno respalda a Toledo tras revelarse que dio curso a resolución de Anglo American tras primer derrame: “Cumple con todos los estándares”",
-    "enlace": "https://www.nostalgica.cl/gobierno-respalda-a-toledo-tras-revelarse-que-dio-curso-a-resolucion-de-anglo-american-tras-primer-derrame-cumple-con-todos-los-estandares/?utm_source=rss&utm_medium=rss&utm_campaign=gobierno-respalda-a-toledo-tras-revelarse-que-dio-curso-a-resolucion-de-anglo-american-tras-primer-derrame-cumple-con-todos-los-estandares",
+    "titulo": "El calor extremo marcará la Nochebuena en Atacama con temperaturas de hasta 36 °C",
+    "enlace": "https://www.nostalgica.cl/el-calor-extremo-marcara-la-nochebuena-en-atacama-con-temperaturas-de-hasta-36-c/?utm_source=rss&utm_medium=rss&utm_campaign=el-calor-extremo-marcara-la-nochebuena-en-atacama-con-temperaturas-de-hasta-36-c",
     "descripcion": "",
     "publicado": "",
     "medio": "Nostalgica",
@@ -1584,11 +1584,83 @@
     "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
   },
   {
-    "titulo": "Condenan a hombre por violar a mujer con discapacidad mental y abusar del hijo nacido de la agresión",
-    "enlace": "https://www.nostalgica.cl/condenan-a-hombre-por-violar-a-mujer-con-discapacidad-mental-y-abusar-del-hijo-nacido-de-la-agresion/?utm_source=rss&utm_medium=rss&utm_campaign=condenan-a-hombre-por-violar-a-mujer-con-discapacidad-mental-y-abusar-del-hijo-nacido-de-la-agresion",
+    "titulo": "Hablemos Legalmente",
+    "enlace": "https://www.nostalgica.cl/hablemos-legalmente-7/?utm_source=rss&utm_medium=rss&utm_campaign=hablemos-legalmente-7",
     "descripcion": "",
     "publicado": "",
     "medio": "Nostalgica",
+    "zona": "Atacama",
+    "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
+  },
+  {
+    "titulo": "Fiestas de fin de año: las claves para disfrutar de la comida sin descuidar la alimentación.",
+    "enlace": "https://www.maray.cl/podcast-de-noticias/24/12/2026/fiestas-de-fin-de-ano-las-claves-para-disfrutar-de-la-comida-sin-descuidar-la-alimentacion/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "Maray",
+    "zona": "Atacama",
+    "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
+  },
+  {
+    "titulo": "Caldera, Chañaral y Huasco entre las comunas beneficiadas con medidas de apoyo a pescadores artesanales.",
+    "enlace": "https://www.maray.cl/podcast-de-noticias/24/12/2026/caldera-chanaral-y-huasco-entre-las-comunas-beneficiadas-con-medidas-de-apoyo-a-pescadores-artesanales/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "Maray",
+    "zona": "Atacama",
+    "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
+  },
+  {
+    "titulo": "Fiscalizan buses interurbanos ante aumento de viajes por el fin de semana largo de Navidad en Copiapó",
+    "enlace": "https://www.maray.cl/podcast-de-noticias/24/12/2026/fiscalizan-buses-interurbanos-ante-aumento-de-viajes-por-el-fin-de-semana-largo-de-navidad-en-copiapo/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "Maray",
+    "zona": "Atacama",
+    "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
+  },
+  {
+    "titulo": "Tierra Amarilla mantiene Alerta Amarilla por aumento del caudal del río Pastillo debido al deshielo",
+    "enlace": "https://www.maray.cl/podcast-de-noticias/24/12/2026/tierra-amarilla-mantiene-alerta-amarilla-por-aumento-del-caudal-del-rio-pastillo-debido-al-deshielo/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "Maray",
+    "zona": "Atacama",
+    "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
+  },
+  {
+    "titulo": "Anglo American niega «culpa o dolo» por contaminación del Mapocho en Santiago",
+    "enlace": "https://www.maray.cl/pais/24/12/2026/anglo-american-niega-culpa-o-dolo-por-contaminacion-del-mapocho-en-santiago/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "Maray",
+    "zona": "Atacama",
+    "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
+  },
+  {
+    "titulo": "La ONU designa en Nueva York a la primera mujer que dirigirá el organismo",
+    "enlace": "https://www.maray.cl/internacional/24/12/2026/la-onu-designa-en-nueva-york-a-la-primera-mujer-que-dirigira-el-organismo/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "Maray",
+    "zona": "Atacama",
+    "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
+  },
+  {
+    "titulo": "Vallenar: Fiscalía obtuvo prisión preventiva de imputados por delitos de homicidio",
+    "enlace": "https://www.maray.cl/atacama/24/12/2026/vallenar-fiscalia-obtuvo-prision-preventiva-de-imputados-por-delitos-de-homicidio/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "Maray",
+    "zona": "Atacama",
+    "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
+  },
+  {
+    "titulo": "Atacama suma 13 funcionarios de Gendarmería para reforzar la seguridad de los recintos penales",
+    "enlace": "https://www.maray.cl/atacama/24/12/2026/atacama-suma-13-funcionarios-de-gendarmeria-para-reforzar-la-seguridad-de-los-recintos-penales/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "Maray",
     "zona": "Atacama",
     "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
   },
@@ -1604,78 +1676,6 @@
   {
     "titulo": "Colo Colo avanza en las negociaciones para traer de regreso a Bruno Barticciotto a Chile",
     "enlace": "https://www.maray.cl/deportes/23/12/2026/colo-colo-avanza-en-las-negociaciones-para-traer-de-regreso-a-bruno-barticciotto-a-chile/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "Maray",
-    "zona": "Atacama",
-    "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
-  },
-  {
-    "titulo": "Atacama fortalece el capital humano especializado en electromovilidad con formación de 22 nuevos técnicos",
-    "enlace": "https://www.maray.cl/atacama/23/12/2026/atacama-fortalece-el-capital-humano-especializado-en-electromovilidad-con-formacion-de-22-nuevos-tecnicos/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "Maray",
-    "zona": "Atacama",
-    "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
-  },
-  {
-    "titulo": "Sernageomin ordena paralizar la producción de Los Bronces en la Región Metropolitana",
-    "enlace": "https://www.maray.cl/pais/23/12/2026/sernageomin-ordena-paralizar-la-produccion-de-los-bronces-en-la-region-metropolitana/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "Maray",
-    "zona": "Atacama",
-    "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
-  },
-  {
-    "titulo": "Más de 350 personas visitaron la planta desaladora de Nueva Atacama durante 2026",
-    "enlace": "https://www.maray.cl/atacama/23/12/2026/mas-de-350-personas-visitaron-la-planta-desaladora-de-nueva-atacama-durante-2026/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "Maray",
-    "zona": "Atacama",
-    "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
-  },
-  {
-    "titulo": "Cerca de 100 carabineros diarios resguardarán la Fiesta Grande de Andacollo",
-    "enlace": "https://www.maray.cl/pais/23/12/2026/cerca-de-100-carabineros-diarios-resguardaran-la-fiesta-grande-de-andacollo/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "Maray",
-    "zona": "Atacama",
-    "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
-  },
-  {
-    "titulo": "Bencinas subirán hasta $33,5 por litro en Chile en vísperas de Navidad",
-    "enlace": "https://www.maray.cl/pais/23/12/2026/bencinas-subiran-hasta-335-por-litro-en-chile-en-visperas-de-navidad/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "Maray",
-    "zona": "Atacama",
-    "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
-  },
-  {
-    "titulo": "La U avanza en las negociaciones para concretar el regreso de Matías Dituro a Chile",
-    "enlace": "https://www.maray.cl/deportes/23/12/2026/la-u-avanza-en-las-negociaciones-para-concretar-el-regreso-de-matias-dituro-a-chile/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "Maray",
-    "zona": "Atacama",
-    "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
-  },
-  {
-    "titulo": "Presidente Kast pide la renuncia del presidente de ENAP por caso Anglo American",
-    "enlace": "https://www.maray.cl/pais/23/12/2026/presidente-kast-pide-la-renuncia-del-presidente-de-enap-por-caso-anglo-american/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "Maray",
-    "zona": "Atacama",
-    "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
-  },
-  {
-    "titulo": "Atacama refuerza medidas preventivas ante calor extremo, deshielos e incendios forestales",
-    "enlace": "https://www.maray.cl/atacama/23/12/2026/atacama-refuerza-medidas-preventivas-ante-calor-extremo-deshielos-e-incendios-forestales/",
     "descripcion": "",
     "publicado": "",
     "medio": "Maray",
@@ -1773,6 +1773,15 @@
     "cobertura_radio": "La Ligua 88.9 FM"
   },
   {
+    "titulo": "[REMATE] Viña del Mar: Departamento Población Vergara – 03/FEB/2027",
+    "enlace": "https://diariolaquinta.cl/2026/12/24/remate-vina-del-mar-departamento-poblacion-vergara-03-feb-2027-2/?utm_source=rss&utm_medium=rss&utm_campaign=remate-vina-del-mar-departamento-poblacion-vergara-03-feb-2027-2",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "Diario La Quinta",
+    "zona": "Casablanca",
+    "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
+  },
+  {
     "titulo": "[NOTIFICACIÓN] Tribunal de Familia de San Antonio: Alimentos RIT C-519-2026 «Berroeta / Jorquera»",
     "enlace": "https://diariolaquinta.cl/2026/12/23/notificacion-tribunal-de-familia-de-san-antonio-alimentos-rit-c-519-2026-berroeta-jorquera-3/?utm_source=rss&utm_medium=rss&utm_campaign=notificacion-tribunal-de-familia-de-san-antonio-alimentos-rit-c-519-2026-berroeta-jorquera-3",
     "descripcion": "",
@@ -1854,17 +1863,8 @@
     "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
   },
   {
-    "titulo": "[OPINIÓN] “La contaminación de las aguas, un riesgo no sólo sanitario” (Héctor Ireland Carrasco)",
-    "enlace": "https://diariolaquinta.cl/2026/12/20/opinion-la-contaminacion-de-las-aguas-un-riesgo-no-solo-sanitario-hector-ireland-carrasco/?utm_source=rss&utm_medium=rss&utm_campaign=opinion-la-contaminacion-de-las-aguas-un-riesgo-no-solo-sanitario-hector-ireland-carrasco",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "Diario La Quinta",
-    "zona": "Casablanca",
-    "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
-  },
-  {
-    "titulo": "Apple actualiza sus sistemas: ¿qué riesgos corres al no actualizar tus dispositivos?",
-    "enlace": "https://g5noticias.cl/2026/12/24/apple-actualiza-sus-sistemas-que-riesgos-corres-al-no-actualizar-tus-dispositivos/",
+    "titulo": "Compra de terreno concentra el 80% de la inversión solicitada para el diseño de un centro especializado del Van Buren",
+    "enlace": "https://g5noticias.cl/2026/12/24/compra-de-terreno-concentra-el-80-de-la-inversion-solicitada-para-el-diseno-de-un-centro-especializado-del-van-buren/",
     "descripcion": "",
     "publicado": "",
     "medio": "G5",
@@ -1872,8 +1872,8 @@
     "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
   },
   {
-    "titulo": "FedEx despliega en Chile su experiencia global en logística farmacéutica",
-    "enlace": "https://g5noticias.cl/2026/12/24/fedex-despliega-en-chile-su-experiencia-global-en-logistica-farmaceutica/",
+    "titulo": "Copiapó: Fiscalía y PDI concretan detención de imputados por ataque con bomba tipo molotov",
+    "enlace": "https://g5noticias.cl/2026/12/24/copiapo-fiscalia-y-pdi-concretan-detencion-de-imputados-por-ataque-con-bomba-tipo-molotov/",
     "descripcion": "",
     "publicado": "",
     "medio": "G5",
@@ -1881,8 +1881,8 @@
     "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
   },
   {
-    "titulo": "Hub Metropolitano inaugura el MktLab, un laboratorio gratuito de marketing para emprendedores, mipymes y negocios",
-    "enlace": "https://g5noticias.cl/2026/12/24/hub-metropolitano-inaugura-el-mktlab-un-laboratorio-gratuito-de-marketing-para-emprendedores-mipymes-y-negocios/",
+    "titulo": "Los regalos llegarán a casa: Carabineros y vecinos logran recuperar 100% de encomiendas navideñas minutos después de un asalto en la comuna de Puente Alto",
+    "enlace": "https://g5noticias.cl/2026/12/24/los-regalos-llegaran-a-casa-carabineros-y-vecinos-logran-recuperar-100-de-encomiendas-navidenas-minutos-despues-de-un-asalto-en-la-comuna-de-puente-alto/",
     "descripcion": "",
     "publicado": "",
     "medio": "G5",
@@ -1890,8 +1890,8 @@
     "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
   },
   {
-    "titulo": "Pescadores Industriales del Biobío refuerza su agenda de sostenibilidad con siete ámbitos de trabajo para 2027",
-    "enlace": "https://g5noticias.cl/2026/12/24/pescadores-industriales-del-biobio-refuerza-su-agenda-de-sostenibilidad-con-siete-ambitos-de-trabajo-para-2027/",
+    "titulo": "Municipio de Viña del Mar premió a los ganadores del primer concurso de «vitrinas navideñas»",
+    "enlace": "https://g5noticias.cl/2026/12/24/municipio-de-vina-del-mar-premio-a-los-ganadores-del-primer-concurso-de-vitrinas-navidenas/",
     "descripcion": "",
     "publicado": "",
     "medio": "G5",
@@ -1899,8 +1899,8 @@
     "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
   },
   {
-    "titulo": "¿Le mandaste a la IA una foto de la prueba de tu hijo? Su nombre, colegio y nota podrían quedar guardados",
-    "enlace": "https://g5noticias.cl/2026/12/24/le-mandaste-a-la-ia-una-foto-de-la-prueba-de-tu-hijo-su-nombre-colegio-y-nota-podrian-quedar-guardados/",
+    "titulo": "Comisión del Senado aprueba y despacha a la Sala proyecto del diputado Ulloa que elimina la función de notificaciones judiciales de Carabineros",
+    "enlace": "https://g5noticias.cl/2026/12/24/comision-del-senado-aprueba-y-despacha-a-la-sala-proyecto-del-diputado-ulloa-que-elimina-la-funcion-de-notificaciones-judiciales-de-carabineros/",
     "descripcion": "",
     "publicado": "",
     "medio": "G5",
@@ -1908,8 +1908,8 @@
     "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
   },
   {
-    "titulo": "Los Bronces: las lecciones olvidadas, por Francisco Álvarez, académico de Química y Farmacia UNAB y ex seremi de Salud",
-    "enlace": "https://g5noticias.cl/2026/12/24/los-bronces-las-lecciones-olvidadas-por-francisco-alvarez-academico-de-quimica-y-farmacia-unab-y-ex-seremi-de-salud/",
+    "titulo": "Gobierno anuncia querella contra Anglo American por Ley de Seguridad del Estado",
+    "enlace": "https://g5noticias.cl/2026/12/24/gobierno-anuncia-querella-contra-anglo-american-por-ley-de-seguridad-del-estado/",
     "descripcion": "",
     "publicado": "",
     "medio": "G5",
@@ -1917,8 +1917,8 @@
     "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
   },
   {
-    "titulo": "2027: el año en que la IA empresarial deberá demostrar su valor, por Leandro Vieira, vicepresidente senior de IA y Tech Cloud para Oracle Latinoamérica",
-    "enlace": "https://g5noticias.cl/2026/12/24/2027-el-ano-en-que-la-ia-empresarial-debera-demostrar-su-valor-por-leandro-vieira-vicepresidente-senior-de-ia-y-tech-cloud-para-oracle-latinoamerica/",
+    "titulo": "Carabineros detiene en pleno centro de Temuco a joven que comercializaba fuegos artificiales artesanales y amenazó de muerte a funcionarios policiales",
+    "enlace": "https://g5noticias.cl/2026/12/24/carabineros-detiene-en-pleno-centro-de-temuco-a-joven-que-comercializaba-fuegos-artificiales-artesanales-y-amenazo-de-muerte-a-funcionarios-policiales/",
     "descripcion": "",
     "publicado": "",
     "medio": "G5",
@@ -1926,8 +1926,8 @@
     "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
   },
   {
-    "titulo": "CON-CIENCIA en Acción: ciencia que inspira, acciones que transforman",
-    "enlace": "https://g5noticias.cl/2026/12/24/con-ciencia-en-accion-ciencia-que-inspira-acciones-que-transforman/",
+    "titulo": "¿Hay una edad para dejar de jugar? Psicólogo explica la importancia de los hobbies en la adultez",
+    "enlace": "https://g5noticias.cl/2026/12/24/hay-una-edad-para-dejar-de-jugar-psicologo-explica-la-importancia-de-los-hobbies-en-la-adultez/",
     "descripcion": "",
     "publicado": "",
     "medio": "G5",
@@ -1935,8 +1935,8 @@
     "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
   },
   {
-    "titulo": "Los Lagos da un salto decisivo hacia la economía circular con Centro Tecnológico de más de $17.600 millones",
-    "enlace": "https://g5noticias.cl/2026/12/24/los-lagos-da-un-salto-decisivo-hacia-la-economia-circular-con-centro-tecnologico-de-mas-de-17-600-millones/",
+    "titulo": "Academia Motos Chile, Honda y CONASET lanzan cursos gratuitos de conducción para fortalecer la seguridad vial de motociclistas",
+    "enlace": "https://g5noticias.cl/2026/12/24/academia-motos-chile-honda-y-conaset-lanzan-cursos-gratuitos-de-conduccion-para-fortalecer-la-seguridad-vial-de-motociclistas/",
     "descripcion": "",
     "publicado": "",
     "medio": "G5",
@@ -1944,8 +1944,8 @@
     "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
   },
   {
-    "titulo": "Soprole triplica su flota de camiones eléctricos refrigerados y se posiciona como la más grande del país",
-    "enlace": "https://g5noticias.cl/2026/12/24/soprole-triplica-su-flota-de-camiones-electricos-refrigerados-y-se-posiciona-como-la-mas-grande-del-pais/",
+    "titulo": "41% de las personas mayores cortó una llamada a una empresa porque no logró hablar con una persona",
+    "enlace": "https://g5noticias.cl/2026/12/24/41-de-las-personas-mayores-corto-una-llamada-a-una-empresa-porque-no-logro-hablar-con-una-persona/",
     "descripcion": "",
     "publicado": "",
     "medio": "G5",
@@ -2043,8 +2043,8 @@
     "cobertura_radio": "Arauco 99.1 FM"
   },
   {
-    "titulo": "Presidente Kast solicita renuncia al presidente del directorio de Enap por asumir defensa de Anglo American",
-    "enlace": "https://laprensaaustral.cl/2026/12/23/presidente-kast-solicita-renuncia-al-presidente-del-directorio-de-enap-por-asumir-defensa-de-anglo-american/",
+    "titulo": "Los campeones del tenis de mesa porvenireño",
+    "enlace": "https://laprensaaustral.cl/2026/12/24/los-campeones-del-tenis-de-mesa-porvenireno/",
     "descripcion": "",
     "publicado": "",
     "medio": "La Prensa Austral",
@@ -2052,8 +2052,8 @@
     "cobertura_radio": "Punta Arenas 88.1 FM / Puerto Natales 100.5 FM"
   },
   {
-    "titulo": "Buscan reactivar proyecto de senda de penetración hacia Bahía El Aguila",
-    "enlace": "https://laprensaaustral.cl/2026/12/23/buscan-reactivar-proyecto-de-senda-de-penetracion-hacia-bahia-el-aguila/",
+    "titulo": "Sokol se va al receso como único líder invicto",
+    "enlace": "https://laprensaaustral.cl/2026/12/24/sokol-se-va-al-receso-como-unico-lider-invicto/",
     "descripcion": "",
     "publicado": "",
     "medio": "La Prensa Austral",
@@ -2061,8 +2061,8 @@
     "cobertura_radio": "Punta Arenas 88.1 FM / Puerto Natales 100.5 FM"
   },
   {
-    "titulo": "Presidente del directorio de ENAP participa en defensa de CEO de Anglo American por desastre ambiental",
-    "enlace": "https://laprensaaustral.cl/2026/12/23/presidente-del-directorio-de-enap-participa-en-defensa-de-ceo-de-anglo-american-por-desastre-ambiental/",
+    "titulo": "Crece la inquietud de familias ante el incierto futuro  de los apoyos especializados en colegios públicos",
+    "enlace": "https://laprensaaustral.cl/2026/12/24/crece-la-inquietud-de-familias-ante-el-incierto-futuro-de-los-apoyos-especializados-en-colegios-publicos/",
     "descripcion": "",
     "publicado": "",
     "medio": "La Prensa Austral",
@@ -2070,8 +2070,8 @@
     "cobertura_radio": "Punta Arenas 88.1 FM / Puerto Natales 100.5 FM"
   },
   {
-    "titulo": "Goleador al Colo",
-    "enlace": "https://laprensaaustral.cl/2026/12/23/goleador-al-colo/",
+    "titulo": "Hernán Millas y Punta Arenas",
+    "enlace": "https://laprensaaustral.cl/2026/12/24/hernan-millas-y-punta-arenas/",
     "descripcion": "",
     "publicado": "",
     "medio": "La Prensa Austral",
@@ -2079,8 +2079,8 @@
     "cobertura_radio": "Punta Arenas 88.1 FM / Puerto Natales 100.5 FM"
   },
   {
-    "titulo": "Serios incidentes en la final del “basket” chileno",
-    "enlace": "https://laprensaaustral.cl/2026/12/23/serios-incidentes-en-la-final-del-basket-chileno/",
+    "titulo": "El inaceptable riesgo que enfrentan los nuevos médicos de la Umag",
+    "enlace": "https://laprensaaustral.cl/2026/12/24/el-inaceptable-riesgo-que-enfrentan-los-nuevos-medicos-de-la-umag/",
     "descripcion": "",
     "publicado": "",
     "medio": "La Prensa Austral",
@@ -2088,8 +2088,8 @@
     "cobertura_radio": "Punta Arenas 88.1 FM / Puerto Natales 100.5 FM"
   },
   {
-    "titulo": "Justicia argentina: lo de Maradona fue homicidio",
-    "enlace": "https://laprensaaustral.cl/2026/12/23/justicia-argentina-lo-de-maradona-fue-homicidio/",
+    "titulo": "Tres medallas nacionales coronan el  camino deportivo de Mateo Bastías",
+    "enlace": "https://laprensaaustral.cl/2026/12/24/tres-medallas-nacionales-coronan-el-camino-deportivo-de-mateo-bastias/",
     "descripcion": "",
     "publicado": "",
     "medio": "La Prensa Austral",
@@ -2097,8 +2097,8 @@
     "cobertura_radio": "Punta Arenas 88.1 FM / Puerto Natales 100.5 FM"
   },
   {
-    "titulo": "Valentina Ojeda destacó  pese a derrota en “semis” del básquetbol argentino",
-    "enlace": "https://laprensaaustral.cl/2026/12/23/valentina-ojeda-destaco-pese-a-derrota-en-semis-del-basquetbol-argentino/",
+    "titulo": "PPL Palooza reunió a estudiantes de cuatro  establecimientos en su segunda versión",
+    "enlace": "https://laprensaaustral.cl/2026/12/24/ppl-palooza-reunio-a-estudiantes-de-cuatro-establecimientos-en-su-segunda-version/",
     "descripcion": "",
     "publicado": "",
     "medio": "La Prensa Austral",
@@ -2106,8 +2106,8 @@
     "cobertura_radio": "Punta Arenas 88.1 FM / Puerto Natales 100.5 FM"
   },
   {
-    "titulo": "Abordan traspaso de terreno del exgimnasio  Padre Zavattaro a la Policía de Investigaciones",
-    "enlace": "https://laprensaaustral.cl/2026/12/23/abordan-traspaso-de-terreno-del-exgimnasio-padre-zavattaro-a-la-policia-de-investigaciones/",
+    "titulo": "Alrededor de 50 alumnos protagonizaron la  XIII Gala Musical de la Academia Fabián Ruiz",
+    "enlace": "https://laprensaaustral.cl/2026/12/24/alrededor-de-50-alumnos-protagonizaron-la-xiii-gala-musical-de-la-academia-fabian-ruiz/",
     "descripcion": "",
     "publicado": "",
     "medio": "La Prensa Austral",
@@ -2115,8 +2115,8 @@
     "cobertura_radio": "Punta Arenas 88.1 FM / Puerto Natales 100.5 FM"
   },
   {
-    "titulo": "Unidad de Pasos Fronterizos aplica encuesta para  saber calidad de atención que reciben los viajantes",
-    "enlace": "https://laprensaaustral.cl/2026/12/23/unidad-de-pasos-fronterizos-aplica-encuesta-para-saber-calidad-de-atencion-que-reciben-los-viajantes/",
+    "titulo": "Paraguay declara “catástrofe climática” por 120 días  tras inundaciones que dejan al menos 26 muertos",
+    "enlace": "https://laprensaaustral.cl/2026/12/24/paraguay-declara-catastrofe-climatica-por-120-dias-tras-inundaciones-que-dejan-al-menos-26-muertos/",
     "descripcion": "",
     "publicado": "",
     "medio": "La Prensa Austral",
@@ -2124,13 +2124,22 @@
     "cobertura_radio": "Punta Arenas 88.1 FM / Puerto Natales 100.5 FM"
   },
   {
-    "titulo": "Reclamos de consumidores en Magallanes  aumentaron de 4.500 a cerca de 5.300 el último año",
-    "enlace": "https://laprensaaustral.cl/2026/12/23/reclamos-de-consumidores-en-magallanes-aumentaron-de-4-500-a-cerca-de-5-300-el-ultimo-ano/",
+    "titulo": "Tras amenazas de Trump, Estados Unidos realiza ejercicios militares cerca de Cuba",
+    "enlace": "https://laprensaaustral.cl/2026/12/24/tras-amenazas-de-trump-estados-unidos-realiza-ejercicios-militares-cerca-de-cuba/",
     "descripcion": "",
     "publicado": "",
     "medio": "La Prensa Austral",
     "zona": "Punta Arenas",
     "cobertura_radio": "Punta Arenas 88.1 FM / Puerto Natales 100.5 FM"
+  },
+  {
+    "titulo": "Delegación Presidencial Provincial de Última Esperanza y Rotary Club acompañan a personas mayores con entrega de canastas familiares en Puerto Natales",
+    "enlace": "https://elmagallanico.com/2026/12/24/delegacion-presidencial-provincial-de-ultima-esperanza-y-rotary-club-acompanan-a-personas-mayores-con-entrega-de-canastas-familiares-en-puerto-natales/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "El Magallánico",
+    "zona": "Punta Arenas",
+    "cobertura_radio": "Punta Arenas 88.1 FM"
   },
   {
     "titulo": "Artista fueguina presenta “La última voz del viento” en Porvenir",
@@ -2214,98 +2223,89 @@
     "cobertura_radio": "Punta Arenas 88.1 FM"
   },
   {
-    "titulo": "Extienden plazo para postular al Subsidio al Empleo hasta el 31 de diciembre",
-    "enlace": "https://elmagallanico.com/2026/12/17/extienden-plazo-para-postular-al-subsidio-al-empleo-hasta-el-31-de-diciembre/",
+    "titulo": "Programas de reescolarización «Caminos de Libertad» y «Caminos de la Tarde» de Punta Arenas alertan por posible desvinculación de profesionales y falta de certezas para 2027.",
+    "enlace": "https://www.ovejeronoticias.cl/2026/12/programas-de-reescolarizacion-caminos-de-libertad-y-caminos-de-la-tarde-de-punta-arenas-alertan-por-posible-desvinculacion-de-profesionales-y-falta-de-certezas-para-2027/",
     "descripcion": "",
     "publicado": "",
-    "medio": "El Magallánico",
+    "medio": "Ovejero Noticias",
     "zona": "Punta Arenas",
-    "cobertura_radio": "Punta Arenas 88.1 FM"
+    "cobertura_radio": "Punta Arenas 88.1 FM / Puerto Natales 100.5 FM"
+  },
+  {
+    "titulo": "Seremi de Gobierno destaca avances sociales y desafíos de Magallanes en mensaje de Navidad y Año Nuevo.",
+    "enlace": "https://www.ovejeronoticias.cl/2026/12/seremi-de-gobierno-destaca-avances-sociales-y-desafios-de-magallanes-en-mensaje-de-navidad-y-ano-nuevo/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "Ovejero Noticias",
+    "zona": "Punta Arenas",
+    "cobertura_radio": "Punta Arenas 88.1 FM / Puerto Natales 100.5 FM"
+  },
+  {
+    "titulo": "Gobernador Regional Jorge Flies y autoridades inauguran la  primera piedra de futuro condominio «Los Flamencos 2» en Punta Arenas.",
+    "enlace": "https://www.ovejeronoticias.cl/2026/12/gobernador-regional-jorge-flies-y-autoridades-inauguran-la-primera-piedra-de-futuro-condominio-los-flamencos-2-en-punta-arenas/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "Ovejero Noticias",
+    "zona": "Punta Arenas",
+    "cobertura_radio": "Punta Arenas 88.1 FM / Puerto Natales 100.5 FM"
+  },
+  {
+    "titulo": "Programa de la Oficina Local de la Niñez ejecutado por el Gobierno Regional termina el 2026 en Punta Arenas con más de 500 familias conectadas.",
+    "enlace": "https://www.ovejeronoticias.cl/2026/12/programa-de-la-oficina-local-de-la-ninez-ejecutado-por-el-gobierno-regional-termina-el-2026-en-punta-arenas-con-mas-de-500-familias-conectadas/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "Ovejero Noticias",
+    "zona": "Punta Arenas",
+    "cobertura_radio": "Punta Arenas 88.1 FM / Puerto Natales 100.5 FM"
+  },
+  {
+    "titulo": "Programa Abriendo Caminos reunió a 28 familias de Natales y Punta Arenas en una celebración navideña.",
+    "enlace": "https://www.ovejeronoticias.cl/2026/12/programa-abriendo-caminos-reunio-a-28-familias-de-natales-y-punta-arenas-en-una-celebracion-navidena/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "Ovejero Noticias",
+    "zona": "Punta Arenas",
+    "cobertura_radio": "Punta Arenas 88.1 FM / Puerto Natales 100.5 FM"
+  },
+  {
+    "titulo": "Disfrutar sin endeudarse: la importancia de cuidar el presupuesto | Matías Salazar, Director Regional de SERNAC Magallanes | Opinión",
+    "enlace": "https://www.ovejeronoticias.cl/2026/12/disfrutar-sin-endeudarse-la-importancia-de-cuidar-el-presupuesto-matias-salazar-director-regional-de-sernac-magallanes-opinion/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "Ovejero Noticias",
+    "zona": "Punta Arenas",
+    "cobertura_radio": "Punta Arenas 88.1 FM / Puerto Natales 100.5 FM"
+  },
+  {
+    "titulo": "Carabineros participó en el rescate de turista australiano lesionado en Base Torres",
+    "enlace": "https://www.ovejeronoticias.cl/2026/12/carabineros-participo-en-el-rescate-de-turista-australiano-lesionado-en-base-torres/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "Ovejero Noticias",
+    "zona": "Punta Arenas",
+    "cobertura_radio": "Punta Arenas 88.1 FM / Puerto Natales 100.5 FM"
+  },
+  {
+    "titulo": "Sindicato de Trabajadores de ENAP Magallanes cuestiona criterios políticos en nombramientos tras salida de Cristián Muga",
+    "enlace": "https://www.ovejeronoticias.cl/2026/12/sindicato-de-trabajadores-de-enap-magallanes-cuestiona-criterios-politicos-en-nombramientos-tras-salida-de-cristian-muga/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "Ovejero Noticias",
+    "zona": "Punta Arenas",
+    "cobertura_radio": "Punta Arenas 88.1 FM / Puerto Natales 100.5 FM"
+  },
+  {
+    "titulo": "Magallanes enfrenta el desafío de fortalecer la generación de empleo formal durante 2027.",
+    "enlace": "https://www.ovejeronoticias.cl/2026/12/magallanes-enfrenta-el-desafio-de-fortalecer-la-generacion-de-empleo-formal-durante-2027/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "Ovejero Noticias",
+    "zona": "Punta Arenas",
+    "cobertura_radio": "Punta Arenas 88.1 FM / Puerto Natales 100.5 FM"
   },
   {
     "titulo": "Concluyó  exitosa Campaña Antártica Conjunta Glaciar Unión 2026.",
     "enlace": "https://www.ovejeronoticias.cl/2026/12/concluyo-exitosa-campana-antartica-conjunta-glaciar-union-2026/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "Ovejero Noticias",
-    "zona": "Punta Arenas",
-    "cobertura_radio": "Punta Arenas 88.1 FM / Puerto Natales 100.5 FM"
-  },
-  {
-    "titulo": "ENAP anuncia alza de las bencinas de hasta $33,5 por litro y una baja en el precio del diésel.",
-    "enlace": "https://www.ovejeronoticias.cl/2026/12/enap-anuncia-alza-de-las-bencinas-de-hasta-335-por-litro-y-una-baja-en-el-precio-del-diesel/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "Ovejero Noticias",
-    "zona": "Punta Arenas",
-    "cobertura_radio": "Punta Arenas 88.1 FM / Puerto Natales 100.5 FM"
-  },
-  {
-    "titulo": "Se realizarán en Punta Arenas diversas Ferias Gourmet ante contingencia agrícola en la zona central del país.",
-    "enlace": "https://www.ovejeronoticias.cl/2026/12/se-realizaran-en-punta-arenas-diversas-ferias-gourmet-ante-contingencia-agricola-en-la-zona-central-del-pais/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "Ovejero Noticias",
-    "zona": "Punta Arenas",
-    "cobertura_radio": "Punta Arenas 88.1 FM / Puerto Natales 100.5 FM"
-  },
-  {
-    "titulo": "Alcalde de Porvenir solicita plan de emergencia para garantizar el abastecimiento alimentario de Magallanes ante contaminación del río Mapocho.",
-    "enlace": "https://www.ovejeronoticias.cl/2026/12/alcalde-de-porvenir-solicita-plan-de-emergencia-para-garantizar-el-abastecimiento-alimentario-de-magallanes-ante-contaminacion-del-rio-mapocho/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "Ovejero Noticias",
-    "zona": "Punta Arenas",
-    "cobertura_radio": "Punta Arenas 88.1 FM / Puerto Natales 100.5 FM"
-  },
-  {
-    "titulo": "Presidente de ENAP | Roberto Munita Morgan, Director de Administración Pública, Universidad Andrés Bello | Carta al  Director",
-    "enlace": "https://www.ovejeronoticias.cl/2026/12/presidente-de-enap-roberto-munita-morgan-director-de-administracion-publica-universidad-andres-bello-carta-al-director/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "Ovejero Noticias",
-    "zona": "Punta Arenas",
-    "cobertura_radio": "Punta Arenas 88.1 FM / Puerto Natales 100.5 FM"
-  },
-  {
-    "titulo": "El viejo Pascuero tiene una cita con la historia en Fuerte Bulnes.",
-    "enlace": "https://www.ovejeronoticias.cl/2026/12/el-viejo-pascuero-tiene-una-cita-con-la-historia-en-fuerte-bulnes/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "Ovejero Noticias",
-    "zona": "Punta Arenas",
-    "cobertura_radio": "Punta Arenas 88.1 FM / Puerto Natales 100.5 FM"
-  },
-  {
-    "titulo": "CORMUPA garantiza funcionamiento del SAR Damianovic las 24 horas.",
-    "enlace": "https://www.ovejeronoticias.cl/2026/12/cormupa-garantiza-funcionamiento-del-sar-damianovic-las-24-horas/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "Ovejero Noticias",
-    "zona": "Punta Arenas",
-    "cobertura_radio": "Punta Arenas 88.1 FM / Puerto Natales 100.5 FM"
-  },
-  {
-    "titulo": "Municipalidad reconoció a 53 deportistas destacados de Punta Arenas.",
-    "enlace": "https://www.ovejeronoticias.cl/2026/12/municipalidad-reconocio-a-53-deportistas-destacados-de-punta-arenas/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "Ovejero Noticias",
-    "zona": "Punta Arenas",
-    "cobertura_radio": "Punta Arenas 88.1 FM / Puerto Natales 100.5 FM"
-  },
-  {
-    "titulo": "Llaman a respetar el descanso irrenunciable de los trabajadores del comercio en Magallanes.",
-    "enlace": "https://www.ovejeronoticias.cl/2026/12/llaman-a-respetar-el-descanso-irrenunciable-de-los-trabajadores-del-comercio-en-magallanes/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "Ovejero Noticias",
-    "zona": "Punta Arenas",
-    "cobertura_radio": "Punta Arenas 88.1 FM / Puerto Natales 100.5 FM"
-  },
-  {
-    "titulo": "Cristián Muga deja la presidencia del directorio de ENAP tras solicitud del Presidente Kast",
-    "enlace": "https://www.ovejeronoticias.cl/2026/12/cristian-muga-deja-la-presidencia-del-directorio-de-enap-tras-solicitud-del-presidente-kast/",
     "descripcion": "",
     "publicado": "",
     "medio": "Ovejero Noticias",
