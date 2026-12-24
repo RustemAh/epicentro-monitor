@@ -1458,6 +1458,15 @@
     "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
   },
   {
+    "titulo": "El Noticiero del Huasco, jueves 24 de diciembre de 2026",
+    "enlace": "https://elnoticierodelhuasco.cl/2026/12/el-noticiero-del-huasco-jueves-24-de-diciembre-de-2026/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "El Noticiero del Huasco",
+    "zona": "Huasco - Freirina",
+    "cobertura_radio": "Huasco - Freirina 97.1 FM"
+  },
+  {
     "titulo": "A casi dos meses del incendio en Vallenar: familias denuncian falta de ayuda y exigen respuestas de las autoridades",
     "enlace": "https://elnoticierodelhuasco.cl/2026/12/a-casi-dos-meses-del-incendio-en-vallenar-familias-denuncian-falta-de-ayuda-y-exigen-respuestas-de-las-autoridades/",
     "descripcion": "",
@@ -1539,15 +1548,6 @@
     "cobertura_radio": "Huasco - Freirina 97.1 FM"
   },
   {
-    "titulo": "Operativo MT-0 permitió detención de dos personas por microtráfico de drogas en Huasco",
-    "enlace": "https://elnoticierodelhuasco.cl/2026/12/operativo-mt-0-permitio-detencion-de-dos-personas-por-microtrafico-de-drogas-en-huasco/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "El Noticiero del Huasco",
-    "zona": "Huasco - Freirina",
-    "cobertura_radio": "Huasco - Freirina 97.1 FM"
-  },
-  {
     "titulo": "Sernageomin dispone clausura temporal de la función productiva de Los Bronces tras incumplimientos de Anglo American",
     "enlace": "https://www.nostalgica.cl/sernageomin-dispone-clausura-temporal-de-lafuncion-productiva-de-los-bronces-trasincumplimientos-de-anglo-american/?utm_source=rss&utm_medium=rss&utm_campaign=sernageomin-dispone-clausura-temporal-de-lafuncion-productiva-de-los-bronces-trasincumplimientos-de-anglo-american",
     "descripcion": "",
@@ -1589,6 +1589,15 @@
     "descripcion": "",
     "publicado": "",
     "medio": "Nostalgica",
+    "zona": "Atacama",
+    "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
+  },
+  {
+    "titulo": "Desplome minero golpea al norte: PIB de Antofagasta se hunde 12% y el de Atacama 10% en tercer trimestre",
+    "enlace": "https://www.maray.cl/atacama/24/12/2026/desplome-minero-golpea-al-norte-pib-de-antofagasta-se-hunde-12-y-el-de-atacama-10-en-tercer-trimestre/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "Maray",
     "zona": "Atacama",
     "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
   },
@@ -1667,15 +1676,6 @@
   {
     "titulo": "Atacama refuerza medidas preventivas ante calor extremo, deshielos e incendios forestales",
     "enlace": "https://www.maray.cl/atacama/23/12/2026/atacama-refuerza-medidas-preventivas-ante-calor-extremo-deshielos-e-incendios-forestales/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "Maray",
-    "zona": "Atacama",
-    "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
-  },
-  {
-    "titulo": "Pescadores artesanales reciben tarjetas de compra en Caldera antes de Navidad",
-    "enlace": "https://www.maray.cl/atacama/23/12/2026/pescadores-artesanales-reciben-tarjetas-de-compra-en-caldera-antes-de-navidad/",
     "descripcion": "",
     "publicado": "",
     "medio": "Maray",
@@ -1863,8 +1863,8 @@
     "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
   },
   {
-    "titulo": "El efectivo mantiene su vigencia y es el gran respaldo ante emergencias en Chile",
-    "enlace": "https://g5noticias.cl/2026/12/23/el-efectivo-mantiene-su-vigencia-y-es-el-gran-respaldo-ante-emergencias-en-chile/",
+    "titulo": "Apple actualiza sus sistemas: ¿qué riesgos corres al no actualizar tus dispositivos?",
+    "enlace": "https://g5noticias.cl/2026/12/24/apple-actualiza-sus-sistemas-que-riesgos-corres-al-no-actualizar-tus-dispositivos/",
     "descripcion": "",
     "publicado": "",
     "medio": "G5",
@@ -1872,8 +1872,8 @@
     "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
   },
   {
-    "titulo": "SalmonChile participa en Navega Fest 2026 para impulsar la innovación y el desarrollo productivo de Chiloé",
-    "enlace": "https://g5noticias.cl/2026/12/23/salmonchile-participa-en-navega-fest-2026-para-impulsar-la-innovacion-y-el-desarrollo-productivo-de-chiloe/",
+    "titulo": "FedEx despliega en Chile su experiencia global en logística farmacéutica",
+    "enlace": "https://g5noticias.cl/2026/12/24/fedex-despliega-en-chile-su-experiencia-global-en-logistica-farmaceutica/",
     "descripcion": "",
     "publicado": "",
     "medio": "G5",
@@ -1881,8 +1881,8 @@
     "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
   },
   {
-    "titulo": "Segundo Tribunal Ambiental realizó visita inspectiva a Los Bronces para resolver solicitud de medidas cautelares del CDE",
-    "enlace": "https://g5noticias.cl/2026/12/23/segundo-tribunal-ambiental-realizo-visita-inspectiva-a-los-bronces-para-resolver-solicitud-de-medidas-cautelares-del-cde/",
+    "titulo": "Hub Metropolitano inaugura el MktLab, un laboratorio gratuito de marketing para emprendedores, mipymes y negocios",
+    "enlace": "https://g5noticias.cl/2026/12/24/hub-metropolitano-inaugura-el-mktlab-un-laboratorio-gratuito-de-marketing-para-emprendedores-mipymes-y-negocios/",
     "descripcion": "",
     "publicado": "",
     "medio": "G5",
@@ -1890,8 +1890,8 @@
     "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
   },
   {
-    "titulo": "¿Por qué se entregan regalos en Navidad y qué significado tiene esta tradición?",
-    "enlace": "https://g5noticias.cl/2026/12/23/por-que-se-entregan-regalos-en-navidad-y-que-significado-tiene-esta-tradicion-2/",
+    "titulo": "Pescadores Industriales del Biobío refuerza su agenda de sostenibilidad con siete ámbitos de trabajo para 2027",
+    "enlace": "https://g5noticias.cl/2026/12/24/pescadores-industriales-del-biobio-refuerza-su-agenda-de-sostenibilidad-con-siete-ambitos-de-trabajo-para-2027/",
     "descripcion": "",
     "publicado": "",
     "medio": "G5",
@@ -1899,8 +1899,8 @@
     "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
   },
   {
-    "titulo": "Qué hacer ante un accidente en casa esta Navidad: Especialista explica los primeros pasos y señales que exigen ir a urgencia",
-    "enlace": "https://g5noticias.cl/2026/12/23/que-hacer-ante-un-accidente-en-casa-esta-navidad-especialista-explica-los-primeros-pasos-y-senales-que-exigen-ir-a-urgencia/",
+    "titulo": "¿Le mandaste a la IA una foto de la prueba de tu hijo? Su nombre, colegio y nota podrían quedar guardados",
+    "enlace": "https://g5noticias.cl/2026/12/24/le-mandaste-a-la-ia-una-foto-de-la-prueba-de-tu-hijo-su-nombre-colegio-y-nota-podrian-quedar-guardados/",
     "descripcion": "",
     "publicado": "",
     "medio": "G5",
@@ -1908,8 +1908,8 @@
     "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
   },
   {
-    "titulo": "Hito en la salud pública del Maule: HRT realiza sus dos primeros trasplantes de córneas y devuelve esperanza a jóvenes pacientes",
-    "enlace": "https://g5noticias.cl/2026/12/23/hito-en-la-salud-publica-del-maule-hrt-realiza-sus-dos-primeros-trasplantes-de-corneas-y-devuelve-esperanza-a-jovenes-pacientes/",
+    "titulo": "Los Bronces: las lecciones olvidadas, por Francisco Álvarez, académico de Química y Farmacia UNAB y ex seremi de Salud",
+    "enlace": "https://g5noticias.cl/2026/12/24/los-bronces-las-lecciones-olvidadas-por-francisco-alvarez-academico-de-quimica-y-farmacia-unab-y-ex-seremi-de-salud/",
     "descripcion": "",
     "publicado": "",
     "medio": "G5",
@@ -1917,8 +1917,8 @@
     "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
   },
   {
-    "titulo": "Hospital Dr. Víctor Hugo Möll de Cabildo recibirá por primera vez a estudiantes de medicina para realizar su internado",
-    "enlace": "https://g5noticias.cl/2026/12/23/hospital-dr-victor-hugo-moll-de-cabildo-recibira-por-primera-vez-a-estudiantes-de-medicina-para-realizar-su-internado/",
+    "titulo": "2027: el año en que la IA empresarial deberá demostrar su valor, por Leandro Vieira, vicepresidente senior de IA y Tech Cloud para Oracle Latinoamérica",
+    "enlace": "https://g5noticias.cl/2026/12/24/2027-el-ano-en-que-la-ia-empresarial-debera-demostrar-su-valor-por-leandro-vieira-vicepresidente-senior-de-ia-y-tech-cloud-para-oracle-latinoamerica/",
     "descripcion": "",
     "publicado": "",
     "medio": "G5",
@@ -1926,8 +1926,8 @@
     "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
   },
   {
-    "titulo": "Universidades del Maule y O’Higgins se adjudican más de $857 millones en fondos ANID 2026",
-    "enlace": "https://g5noticias.cl/2026/12/23/universidades-del-maule-y-ohiggins-se-adjudican-mas-de-857-millones-en-fondos-anid-2026/",
+    "titulo": "CON-CIENCIA en Acción: ciencia que inspira, acciones que transforman",
+    "enlace": "https://g5noticias.cl/2026/12/24/con-ciencia-en-accion-ciencia-que-inspira-acciones-que-transforman/",
     "descripcion": "",
     "publicado": "",
     "medio": "G5",
@@ -1935,8 +1935,8 @@
     "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
   },
   {
-    "titulo": "Empresas de Casablanca conocen herramientas para fortalecer su gestión y el empleo local",
-    "enlace": "https://g5noticias.cl/2026/12/23/empresas-de-casablanca-conocen-herramientas-para-fortalecer-su-gestion-y-el-empleo-local/",
+    "titulo": "Los Lagos da un salto decisivo hacia la economía circular con Centro Tecnológico de más de $17.600 millones",
+    "enlace": "https://g5noticias.cl/2026/12/24/los-lagos-da-un-salto-decisivo-hacia-la-economia-circular-con-centro-tecnologico-de-mas-de-17-600-millones/",
     "descripcion": "",
     "publicado": "",
     "medio": "G5",
@@ -1944,8 +1944,8 @@
     "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
   },
   {
-    "titulo": "Centro Comunitario Las Cañas finalizó con éxito talleres artísticos y culturales que beneficiaron a estudiantes de la Escuela David Ben Gurión",
-    "enlace": "https://g5noticias.cl/2026/12/23/centro-comunitario-las-canas-finalizo-con-exito-talleres-artisticos-y-culturales-que-beneficiaron-a-estudiantes-de-la-escuela-david-ben-gurion/",
+    "titulo": "Soprole triplica su flota de camiones eléctricos refrigerados y se posiciona como la más grande del país",
+    "enlace": "https://g5noticias.cl/2026/12/24/soprole-triplica-su-flota-de-camiones-electricos-refrigerados-y-se-posiciona-como-la-mas-grande-del-pais/",
     "descripcion": "",
     "publicado": "",
     "medio": "G5",
