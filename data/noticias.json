@@ -270,6 +270,24 @@
     "cobertura_radio": "Cobertura IV Región"
   },
   {
+    "titulo": "Valle del Elqui. Cierran ruta 41 antes de llegar a Complejo Fronterizo por crecida de río y socavón",
+    "enlace": "https://serenaycoquimbo.cl/valle-del-elqui-cierran-ruta-41-antes-de-llegar-a-complejo-fronterizo-por-crecida-de-rio-y-socavon/?utm_source=rss&utm_medium=rss&utm_campaign=valle-del-elqui-cierran-ruta-41-antes-de-llegar-a-complejo-fronterizo-por-crecida-de-rio-y-socavon",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "Serena y Coquimbo",
+    "zona": "IV Región",
+    "cobertura_radio": "Toda la red Coquimbo"
+  },
+  {
+    "titulo": "Región Coquimbo. Colisión múltiple de vehículos deja una mujer fallecida y varios lesionados",
+    "enlace": "https://serenaycoquimbo.cl/region-coquimbo-colision-multiple-de-vehiculos-deja-una-mujer-fallecida-y-varios-lesionados/?utm_source=rss&utm_medium=rss&utm_campaign=region-coquimbo-colision-multiple-de-vehiculos-deja-una-mujer-fallecida-y-varios-lesionados",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "Serena y Coquimbo",
+    "zona": "IV Región",
+    "cobertura_radio": "Toda la red Coquimbo"
+  },
+  {
     "titulo": "Región Coquimbo.  Mujer muere tras grave accidente vehicular",
     "enlace": "https://serenaycoquimbo.cl/region-coquimbo-mujer-muere-tras-grave-accidente-vehicular/?utm_source=rss&utm_medium=rss&utm_campaign=region-coquimbo-mujer-muere-tras-grave-accidente-vehicular",
     "descripcion": "",
@@ -335,24 +353,6 @@
   {
     "titulo": "Tía Rica ofrece histórico precio del gramo de oro: alcanza los $30 mil en sucursal de La Serena",
     "enlace": "https://serenaycoquimbo.cl/tia-rica-ofrece-historico-precio-del-gramo-de-oro-alcanza-los-30-mil-en-sucursal-de-la-serena/?utm_source=rss&utm_medium=rss&utm_campaign=tia-rica-ofrece-historico-precio-del-gramo-de-oro-alcanza-los-30-mil-en-sucursal-de-la-serena",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "Serena y Coquimbo",
-    "zona": "IV Región",
-    "cobertura_radio": "Toda la red Coquimbo"
-  },
-  {
-    "titulo": "La Serena: 4taCreActiva cerró un año de trabajo junto a 30 empresas de la Región de Coquimbo",
-    "enlace": "https://serenaycoquimbo.cl/la-serena-4tacreactiva-cerro-un-ano-de-trabajo-junto-a-30-empresas-de-la-region-de-coquimbo/?utm_source=rss&utm_medium=rss&utm_campaign=la-serena-4tacreactiva-cerro-un-ano-de-trabajo-junto-a-30-empresas-de-la-region-de-coquimbo",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "Serena y Coquimbo",
-    "zona": "IV Región",
-    "cobertura_radio": "Toda la red Coquimbo"
-  },
-  {
-    "titulo": "Los Vilos celebró sus 169 años de historia junto a la comunidad",
-    "enlace": "https://serenaycoquimbo.cl/los-vilos-celebro-sus-169-anos-de-historia-junto-a-la-comunidad/?utm_source=rss&utm_medium=rss&utm_campaign=los-vilos-celebro-sus-169-anos-de-historia-junto-a-la-comunidad",
     "descripcion": "",
     "publicado": "",
     "medio": "Serena y Coquimbo",
@@ -1863,6 +1863,60 @@
     "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
   },
   {
+    "titulo": "Estudio de Fundación Paz Ciudadana aporta antecedentes sobre la relación entre iluminación pública y delitos",
+    "enlace": "https://g5noticias.cl/2026/12/26/estudio-de-fundacion-paz-ciudadana-aporta-antecedentes-sobre-la-relacion-entre-iluminacion-publica-y-delitos/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "G5",
+    "zona": "Valparaiso",
+    "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
+  },
+  {
+    "titulo": "Contagios en aumento en Navidad: cifras nacionales muestran un alza en Covid y mantención de la Influenza A",
+    "enlace": "https://g5noticias.cl/2026/12/25/contagios-en-aumento-en-navidad-cifras-nacionales-muestran-un-alza-en-covid-y-mantencion-de-la-influenza-a/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "G5",
+    "zona": "Valparaiso",
+    "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
+  },
+  {
+    "titulo": "Velocidades sobre 160 km/h y narcotest positivos dejan seis detenidos en esta Navidad",
+    "enlace": "https://g5noticias.cl/2026/12/25/velocidades-sobre-160-km-h-y-narcotest-positivos-dejan-seis-detenidos-en-esta-navidad/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "G5",
+    "zona": "Valparaiso",
+    "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
+  },
+  {
+    "titulo": "Ruta 41 permanece cerrada a la altura del kilómetro 136 por socavón provocado por desborde del río Turbio",
+    "enlace": "https://g5noticias.cl/2026/12/25/ruta-41-permanece-cerrada-a-la-altura-del-kilometro-136-por-socavon-provocado-por-desborde-del-rio-turbio/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "G5",
+    "zona": "Valparaiso",
+    "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
+  },
+  {
+    "titulo": "Diputado Teao exige emergencia sanitaria y agrícola en la Provincia de San Antonio por presencia de metales sobre la norma en el río Maipo",
+    "enlace": "https://g5noticias.cl/2026/12/25/diputado-teao-exige-emergencia-sanitaria-y-agricola-en-la-provincia-de-san-antonio-por-presencia-de-metales-sobre-la-norma-en-el-rio-maipo/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "G5",
+    "zona": "Valparaiso",
+    "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
+  },
+  {
+    "titulo": "Navidad en el Calvo Mackenna: Providencia entrega regalos a 111 pacientes y conmemora 10 años de solidaridad",
+    "enlace": "https://g5noticias.cl/2026/12/25/navidad-en-el-calvo-mackenna-providencia-entrega-regalos-a-111-pacientes-y-conmemora-10-anos-de-solidaridad/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "G5",
+    "zona": "Valparaiso",
+    "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
+  },
+  {
     "titulo": "La próxima revolución del marketing será convertir los datos en decisiones. Por Andrés Bechan, CEO y cofundador de Waller & Kluger",
     "enlace": "https://g5noticias.cl/2026/12/25/la-proxima-revolucion-del-marketing-sera-convertir-los-datos-en-decisiones-por-andres-bechan-ceo-y-cofundador-de-waller-kluger-2/",
     "descripcion": "",
@@ -1892,60 +1946,6 @@
   {
     "titulo": "Niños de vacaciones y adultos trabajando: cómo organizar el cuidado durante el verano",
     "enlace": "https://g5noticias.cl/2026/12/25/ninos-de-vacaciones-y-adultos-trabajando-como-organizar-el-cuidado-durante-el-verano/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "G5",
-    "zona": "Valparaiso",
-    "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
-  },
-  {
-    "titulo": "El futuro de las cirugías: inteligencia artificial, robótica y realidad aumentada",
-    "enlace": "https://g5noticias.cl/2026/12/25/el-futuro-de-las-cirugias-inteligencia-artificial-robotica-y-realidad-aumentada-2/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "G5",
-    "zona": "Valparaiso",
-    "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
-  },
-  {
-    "titulo": "Investigación del Magíster en One Health de Universidad de Las Américas identifica brechas en la prevención de la triquinelosis en comunidades mapuches de Contulmo",
-    "enlace": "https://g5noticias.cl/2026/12/25/investigacion-del-magister-en-one-health-de-universidad-de-las-americas-identifica-brechas-en-la-prevencion-de-la-triquinelosis-en-comunidades-mapuches-de-contulmo/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "G5",
-    "zona": "Valparaiso",
-    "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
-  },
-  {
-    "titulo": "La bioactividad como eslabón clave en la cadena de valorización de residuos agroindustriales, por Dra. Claudia Altamirano, investigadora PUCV asociada al proyecto «INTERESA» (ANID R23F0004)",
-    "enlace": "https://g5noticias.cl/2026/12/25/la-bioactividad-como-eslabon-clave-en-la-cadena-de-valorizacion-de-residuos-agroindustriales-por-dra-claudia-altamirano-investigadora-pucv-asociada-al-proyecto-interesa-anid-r23f0004/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "G5",
-    "zona": "Valparaiso",
-    "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
-  },
-  {
-    "titulo": "Lynk & Co refuerza su postventa en Chile con la inauguración de una nueva bodega de repuestos junto a DHL Supply Chain",
-    "enlace": "https://g5noticias.cl/2026/12/25/lynk-co-refuerza-su-postventa-en-chile-con-la-inauguracion-de-una-nueva-bodega-de-repuestos-junto-a-dhl-supply-chain/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "G5",
-    "zona": "Valparaiso",
-    "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
-  },
-  {
-    "titulo": "Teatro Municipal de Temuco despedirá el 2026 junto a sus elencos estables en jornada artística gratuita al aire libre en sus jardines",
-    "enlace": "https://g5noticias.cl/2026/12/25/teatro-municipal-de-temuco-despedira-el-2026-junto-a-sus-elencos-estables-en-jornada-artistica-gratuita-al-aire-libre-en-sus-jardines/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "G5",
-    "zona": "Valparaiso",
-    "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
-  },
-  {
-    "titulo": "DGA tras informes PUCV y UPLA por río Maipo: «acreditan excedencias normativas, pero no demuestran su excepcionalidad histórica, su origen específico ni sus eventuales consecuencias agrícolas y sanitarias»",
-    "enlace": "https://g5noticias.cl/2026/12/25/dga-tras-informes-pucv-y-upla-por-rio-maipo-acreditan-excedencias-normativas-pero-no-demuestran-su-excepcionalidad-historica-su-origen-especifico-ni-sus-eventuales-consecuencias-agricolas-y-sanit/",
     "descripcion": "",
     "publicado": "",
     "medio": "G5",
