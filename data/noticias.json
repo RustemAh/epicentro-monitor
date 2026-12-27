@@ -180,6 +180,24 @@
     "cobertura_radio": "Cobertura IV Región"
   },
   {
+    "titulo": "Astrónomos explican las particularidades del eclipse que se verá en Chile el 6 de febrero",
+    "enlace": "https://laserenaonline.cl/2026/12/27/astronomos-explican-las-particularidades-del-eclipse-que-se-vera-en-chile-el-6-de-febrero/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "La Serena Online",
+    "zona": "La Serena",
+    "cobertura_radio": "Cobertura IV Región"
+  },
+  {
+    "titulo": "Villa 89 inaugura nuevos juegos modulares gracias a proyecto GORE de seguridad pública",
+    "enlace": "https://laserenaonline.cl/2026/12/27/villa-89-inaugura-nuevos-juegos-modulares-gracias-a-proyecto-gore-de-seguridad-publica/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "La Serena Online",
+    "zona": "La Serena",
+    "cobertura_radio": "Cobertura IV Región"
+  },
+  {
     "titulo": "Más de 500 familias de la región recibieron sus Títulos de Dominio durante el 2026",
     "enlace": "https://laserenaonline.cl/2026/12/27/mas-de-500-familias-de-la-region-recibieron-sus-titulos-de-dominio-durante-el-2026-2/",
     "descripcion": "",
@@ -245,24 +263,6 @@
   {
     "titulo": "La Serena: Piden adelantar contingente policial tras robo de vehículo a familia turista",
     "enlace": "https://laserenaonline.cl/2026/12/27/la-serena-piden-adelantar-contingente-policial-tras-robo-de-vehiculo-a-familia-turista/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "La Serena Online",
-    "zona": "La Serena",
-    "cobertura_radio": "Cobertura IV Región"
-  },
-  {
-    "titulo": "280 amplias casas a plena marcha en Ovalle",
-    "enlace": "https://laserenaonline.cl/2026/12/27/280-amplias-casas-a-plena-marcha-en-ovalle/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "La Serena Online",
-    "zona": "La Serena",
-    "cobertura_radio": "Cobertura IV Región"
-  },
-  {
-    "titulo": "El tiempo hoy 27 de diciembre para la Región de Coquimbo",
-    "enlace": "https://laserenaonline.cl/2026/12/27/el-tiempo-hoy-27-de-diciembre-para-la-region-de-coquimbo-2/",
     "descripcion": "",
     "publicado": "",
     "medio": "La Serena Online",
@@ -900,8 +900,8 @@
     "cobertura_radio": "Illapel 101.1 FM"
   },
   {
-    "titulo": "Cancelar una hora a tiempo puede beneficiar a otro paciente en Illapel",
-    "enlace": "https://veetv.cl/cancelar-hora-tiempo-beneficiar-otro-paciente-illapel/",
+    "titulo": "Música, gastronomía y turismo marcarán el verano 2027 en Los Vilos",
+    "enlace": "https://veetv.cl/musica-gastronomia-turismo-verano-2027-los-vilos/",
     "descripcion": "",
     "publicado": "",
     "medio": "VeeTV",
@@ -909,8 +909,8 @@
     "cobertura_radio": "Illapel 101.1 FM / Salamanca 88.3 FM"
   },
   {
-    "titulo": "Illapel lamenta el fallecimiento de Luis Lemus Aracena, exalcalde de la comuna",
-    "enlace": "https://veetv.cl/illapel-fallecimiento-luis-lemus-aracena/",
+    "titulo": "Cancelar una hora a tiempo puede beneficiar a otro paciente en Illapel",
+    "enlace": "https://veetv.cl/cancelar-hora-tiempo-beneficiar-otro-paciente-illapel/",
     "descripcion": "",
     "publicado": "",
     "medio": "VeeTV",
@@ -1098,6 +1098,15 @@
     "cobertura_radio": "Los Vilos 98.5 FM"
   },
   {
+    "titulo": "Fatal desenlace: Encuentran sin vida a adolescente de 15 años que era intensamente buscado desde el 24 de diciembre",
+    "enlace": "https://www.davidnoticias.cl/fatal-desenlace-encuentran-sin-vida-a-adolescente-de-15-anos-que-era-intensamente-buscado-desde-el-24-de-diciembre/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "David Noticias",
+    "zona": "Los Vilos",
+    "cobertura_radio": "Los Vilos 98.5 FM"
+  },
+  {
     "titulo": "Chile, al igual que Cuba y Haití, serán las únicas economías que retrocederán en 2026",
     "enlace": "https://www.davidnoticias.cl/chile-al-igual-que-cuba-y-haiti-seran-las-unicas-economias-que-retrocederan-en-2026/",
     "descripcion": "",
@@ -1172,15 +1181,6 @@
   {
     "titulo": "Una persona fallecida deja accidente vehicular por volcamiento en la Ruta 5 Norte, sector Choapa",
     "enlace": "https://www.davidnoticias.cl/una-persona-fallecida-deja-accidente-vehicular-por-volcamiento-en-la-ruta-5-norte-sector-choapa/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "David Noticias",
-    "zona": "Los Vilos",
-    "cobertura_radio": "Los Vilos 98.5 FM"
-  },
-  {
-    "titulo": "Solicitan reactivar juicio ambiental contra Minera Los Pelambres por presunta contaminación en Choapa Viejo",
-    "enlace": "https://www.davidnoticias.cl/solicitan-reactivar-juicio-ambiental-contra-minera-los-pelambres-por-presunta-contaminacion-en-choapa-viejo/",
     "descripcion": "",
     "publicado": "",
     "medio": "David Noticias",
@@ -1548,8 +1548,8 @@
     "cobertura_radio": "Huasco - Freirina 97.1 FM"
   },
   {
-    "titulo": "Constanza Hube: “Pablo Longueira vive un drama, pero en la UDI hay reglas y las tenemos que hacer valer”",
-    "enlace": "https://www.nostalgica.cl/constanza-hube-pablo-longueira-vive-un-drama-pero-en-la-udi-hay-reglas-y-las-tenemos-que-hacer-valer/?utm_source=rss&utm_medium=rss&utm_campaign=constanza-hube-pablo-longueira-vive-un-drama-pero-en-la-udi-hay-reglas-y-las-tenemos-que-hacer-valer",
+    "titulo": "Tribunal ambiental ordena extender paralización Los Bronces hasta el 15 de enero",
+    "enlace": "https://www.nostalgica.cl/tribunal-ambiental-ordena-extender-paralizacion-los-bronces-hasta-el-15-de-enero/?utm_source=rss&utm_medium=rss&utm_campaign=tribunal-ambiental-ordena-extender-paralizacion-los-bronces-hasta-el-15-de-enero",
     "descripcion": "",
     "publicado": "",
     "medio": "Nostalgica",
@@ -1557,8 +1557,8 @@
     "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
   },
   {
-    "titulo": "Brayan Cortés tiene que volver “obligado” a Colo Colo",
-    "enlace": "https://www.nostalgica.cl/brayan-cortes-tiene-que-volver-obligado-a-colo-colo/?utm_source=rss&utm_medium=rss&utm_campaign=brayan-cortes-tiene-que-volver-obligado-a-colo-colo",
+    "titulo": "La SMA ordenó parar Los Bronces por 10 días y Minería planteó revisar el acuerdo con Codelco",
+    "enlace": "https://www.nostalgica.cl/la-sma-ordeno-parar-los-bronces-por-10-dias-y-mineria-planteo-revisar-el-acuerdo-con-codelco/?utm_source=rss&utm_medium=rss&utm_campaign=la-sma-ordeno-parar-los-bronces-por-10-dias-y-mineria-planteo-revisar-el-acuerdo-con-codelco",
     "descripcion": "",
     "publicado": "",
     "medio": "Nostalgica",
@@ -1566,8 +1566,8 @@
     "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
   },
   {
-    "titulo": "Balance nacional vial por Navidad: Suben a 10 las víctimas fatales y 114 personas han sido detenidas",
-    "enlace": "https://www.nostalgica.cl/balance-nacional-vial-por-navidad-suben-a-10-las-victimas-fatales-y-114-personas-han-sido-detenidas/?utm_source=rss&utm_medium=rss&utm_campaign=balance-nacional-vial-por-navidad-suben-a-10-las-victimas-fatales-y-114-personas-han-sido-detenidas",
+    "titulo": "Ola de calor asociada al Niño deja 13 muertos en dos regiones en Bolivia mientras que en La Paz las lluvias causan la muerte de 9 personas",
+    "enlace": "https://www.nostalgica.cl/ola-de-calor-asociada-al-nino-deja-13-muertos-en-dos-regiones-en-bolivia-mientras-que-en-la-paz-las-lluvias-causan-la-muerte-de-9-personas/?utm_source=rss&utm_medium=rss&utm_campaign=ola-de-calor-asociada-al-nino-deja-13-muertos-en-dos-regiones-en-bolivia-mientras-que-en-la-paz-las-lluvias-causan-la-muerte-de-9-personas",
     "descripcion": "",
     "publicado": "",
     "medio": "Nostalgica",
@@ -1575,8 +1575,8 @@
     "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
   },
   {
-    "titulo": "Mundo político manda su apoyo a la diputada Naveillan (PNL) ante complejo estado de salud",
-    "enlace": "https://www.nostalgica.cl/mundo-politico-manda-su-apoyo-a-la-diputada-naveillan-pnl-ante-complejo-estado-de-salud/?utm_source=rss&utm_medium=rss&utm_campaign=mundo-politico-manda-su-apoyo-a-la-diputada-naveillan-pnl-ante-complejo-estado-de-salud",
+    "titulo": "Comunidad del Caribe se ofrece como mediador entre Cuba y EE. UU.",
+    "enlace": "https://www.nostalgica.cl/comunidad-del-caribe-se-ofrece-como-mediador-entre-cuba-y-ee-uu/?utm_source=rss&utm_medium=rss&utm_campaign=comunidad-del-caribe-se-ofrece-como-mediador-entre-cuba-y-ee-uu",
     "descripcion": "",
     "publicado": "",
     "medio": "Nostalgica",
@@ -1584,11 +1584,29 @@
     "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
   },
   {
-    "titulo": "Freirina reunió a agrupaciones regionales y nacionales en su XI Muestra Folclórica",
-    "enlace": "https://www.nostalgica.cl/freirina-reunio-a-agrupaciones-regionales-y-nacionales-en-su-xi-muestra-folclorica/?utm_source=rss&utm_medium=rss&utm_campaign=freirina-reunio-a-agrupaciones-regionales-y-nacionales-en-su-xi-muestra-folclorica",
+    "titulo": "Rescatan a montañista indio en grave estado de salud en el volcán Ojos del Salado",
+    "enlace": "https://www.nostalgica.cl/rescatan-a-montanista-indio-en-grave-estado-de-salud-en-el-volcan-ojos-del-salado/?utm_source=rss&utm_medium=rss&utm_campaign=rescatan-a-montanista-indio-en-grave-estado-de-salud-en-el-volcan-ojos-del-salado",
     "descripcion": "",
     "publicado": "",
     "medio": "Nostalgica",
+    "zona": "Atacama",
+    "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
+  },
+  {
+    "titulo": "MOP refuerza las defensas fluviales de la localidad de Cachiyuyo",
+    "enlace": "https://www.maray.cl/atacama/27/12/2026/mop-refuerza-las-defensas-fluviales-de-la-localidad-de-cachiyuyo/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "Maray",
+    "zona": "Atacama",
+    "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
+  },
+  {
+    "titulo": "Detienen en Copiapó a conductor ebrio que llevaba una pistola de aire comprimido",
+    "enlace": "https://www.maray.cl/atacama/27/12/2026/detienen-en-copiapo-a-conductor-ebrio-que-llevaba-una-pistola-de-aire-comprimido/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "Maray",
     "zona": "Atacama",
     "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
   },
@@ -1658,24 +1676,6 @@
   {
     "titulo": "Pacientes del Huasco ya pueden recibir terapias biológicas sin hospitalizarse",
     "enlace": "https://www.maray.cl/atacama/26/12/2026/pacientes-del-huasco-ya-pueden-recibir-terapias-biologicas-sin-hospitalizarse/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "Maray",
-    "zona": "Atacama",
-    "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
-  },
-  {
-    "titulo": "Brote de ébola supera los 7.000 muertos en la República Democrática del Congo",
-    "enlace": "https://www.maray.cl/internacional/26/12/2026/brote-de-ebola-supera-los-7-000-muertos-en-la-republica-democratica-del-congo/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "Maray",
-    "zona": "Atacama",
-    "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
-  },
-  {
-    "titulo": "Sismo de magnitud 5,0 se registra al noroeste de Chañaral",
-    "enlace": "https://www.maray.cl/atacama/26/12/2026/sismo-de-magnitud-50-se-registra-al-noroeste-de-chanaral/",
     "descripcion": "",
     "publicado": "",
     "medio": "Maray",
@@ -1773,6 +1773,15 @@
     "cobertura_radio": "La Ligua 88.9 FM"
   },
   {
+    "titulo": "[OPINIÓN] Proyecto Las Salinas en Viña del Mar: el negocio de construir sobre una deuda ambiental (Patricio Herman y Gabriel Muñoz)",
+    "enlace": "https://diariolaquinta.cl/2026/12/27/opinion-proyecto-las-salinas-en-vina-del-mar-el-negocio-de-construir-sobre-una-deuda-ambiental-patricio-herman-y-gabriel-munoz/?utm_source=rss&utm_medium=rss&utm_campaign=opinion-proyecto-las-salinas-en-vina-del-mar-el-negocio-de-construir-sobre-una-deuda-ambiental-patricio-herman-y-gabriel-munoz",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "Diario La Quinta",
+    "zona": "Casablanca",
+    "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
+  },
+  {
     "titulo": "[REMATE] Viña del Mar: Departamento Población Vergara – 03/FEB/2027",
     "enlace": "https://diariolaquinta.cl/2026/12/26/remate-vina-del-mar-departamento-poblacion-vergara-03-feb-2027-4/?utm_source=rss&utm_medium=rss&utm_campaign=remate-vina-del-mar-departamento-poblacion-vergara-03-feb-2027-4",
     "descripcion": "",
@@ -1854,12 +1863,12 @@
     "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
   },
   {
-    "titulo": "[NOTIFICACIÓN] Tribunal de Familia de San Antonio: Alimentos RIT C-519-2026 «Berroeta / Jorquera»",
-    "enlace": "https://diariolaquinta.cl/2026/12/21/notificacion-tribunal-de-familia-de-san-antonio-alimentos-rit-c-519-2026-berroeta-jorquera/?utm_source=rss&utm_medium=rss&utm_campaign=notificacion-tribunal-de-familia-de-san-antonio-alimentos-rit-c-519-2026-berroeta-jorquera",
+    "titulo": "Estanflación en casa, ¿cómo ordenar el presupuesto familiar?, por José Navarrete Oyarce, Director del Magíster en Tributación de la Universidad Andrés Bello",
+    "enlace": "https://g5noticias.cl/2026/12/27/estanflacion-en-casa-como-ordenar-el-presupuesto-familiar-por-jose-navarrete-oyarce-director-del-magister-en-tributacion-de-la-universidad-andres-bello/",
     "descripcion": "",
     "publicado": "",
-    "medio": "Diario La Quinta",
-    "zona": "Casablanca",
+    "medio": "G5",
+    "zona": "Valparaiso",
     "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
   },
   {
@@ -1937,15 +1946,6 @@
   {
     "titulo": "En La Serena y Ciudad del Cabo:  Paleontóloga Judith Pardo comparte nuevos hallazgos sobre los antiguos reptiles marinos que habitaron Chile",
     "enlace": "https://g5noticias.cl/2026/12/27/en-la-serena-y-ciudad-del-cabo-paleontologa-judith-pardo-comparte-nuevos-hallazgos-sobre-los-antiguos-reptiles-marinos-que-habitaron-chile/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "G5",
-    "zona": "Valparaiso",
-    "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
-  },
-  {
-    "titulo": "Monte Patria invita a descubrir experiencias de naturaleza, cultura pisquera y tradiciones del Valle del Limarí",
-    "enlace": "https://g5noticias.cl/2026/12/27/monte-patria-invita-a-descubrir-experiencias-de-naturaleza-cultura-pisquera-y-tradiciones-del-valle-del-limari/",
     "descripcion": "",
     "publicado": "",
     "medio": "G5",
@@ -2223,6 +2223,42 @@
     "cobertura_radio": "Punta Arenas 88.1 FM"
   },
   {
+    "titulo": "Punta Arenas registró balance positivo durante fin de semana largo de Navidad",
+    "enlace": "https://www.ovejeronoticias.cl/2026/12/punta-arenas-registro-balance-positivo-durante-fin-de-semana-largo-de-navidad/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "Ovejero Noticias",
+    "zona": "Punta Arenas",
+    "cobertura_radio": "Punta Arenas 88.1 FM / Puerto Natales 100.5 FM"
+  },
+  {
+    "titulo": "Crisis del Mapocho: 92% evalúa mal la gestión de Anglo American y 81% considera que la emergencia no está controlada.",
+    "enlace": "https://www.ovejeronoticias.cl/2026/12/crisis-del-mapocho-92-evalua-mal-la-gestion-de-anglo-american-y-81-considera-que-la-emergencia-no-esta-controlada/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "Ovejero Noticias",
+    "zona": "Punta Arenas",
+    "cobertura_radio": "Punta Arenas 88.1 FM / Puerto Natales 100.5 FM"
+  },
+  {
+    "titulo": "Los orígenes históricos de la presencia de Chile en la Antártica.",
+    "enlace": "https://www.ovejeronoticias.cl/2026/12/los-origenes-historicos-de-la-presencia-de-chile-en-la-antartica/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "Ovejero Noticias",
+    "zona": "Punta Arenas",
+    "cobertura_radio": "Punta Arenas 88.1 FM / Puerto Natales 100.5 FM"
+  },
+  {
+    "titulo": "Tratado Antártico: 65 años de cooperación internacional y un marco jurídico clave para la soberanía de Chile.",
+    "enlace": "https://www.ovejeronoticias.cl/2026/12/tratado-antartico-65-anos-de-cooperacion-internacional-y-un-marco-juridico-clave-para-la-soberania-de-chile/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "Ovejero Noticias",
+    "zona": "Punta Arenas",
+    "cobertura_radio": "Punta Arenas 88.1 FM / Puerto Natales 100.5 FM"
+  },
+  {
     "titulo": "¿Pueden embargar los ahorros para la pensión?",
     "enlace": "https://www.ovejeronoticias.cl/2026/12/pueden-embargar-los-ahorros-para-la-pension/",
     "descripcion": "",
@@ -2270,42 +2306,6 @@
   {
     "titulo": "El Solsticio de verano en Magallanes y la Patagonia.",
     "enlace": "https://www.ovejeronoticias.cl/2026/12/el-solsticio-de-verano-en-magallanes-y-la-patagonia/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "Ovejero Noticias",
-    "zona": "Punta Arenas",
-    "cobertura_radio": "Punta Arenas 88.1 FM / Puerto Natales 100.5 FM"
-  },
-  {
-    "titulo": "Quince familias de Punta Arenas participarán en una nueva versión del programa Apoyo a la Seguridad Alimentaria.",
-    "enlace": "https://www.ovejeronoticias.cl/2026/12/quince-familias-de-punta-arenas-participaran-en-una-nueva-version-del-programa-apoyo-a-la-seguridad-alimentaria/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "Ovejero Noticias",
-    "zona": "Punta Arenas",
-    "cobertura_radio": "Punta Arenas 88.1 FM / Puerto Natales 100.5 FM"
-  },
-  {
-    "titulo": "Los altos costos del transporte marítimo, aéreo y terrestre hacia y desde la Región de Magallanes en 2026.",
-    "enlace": "https://www.ovejeronoticias.cl/2026/12/los-altos-costos-del-transporte-maritimo-aereo-y-terrestre-hacia-y-desde-la-region-de-magallanes-en-2026/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "Ovejero Noticias",
-    "zona": "Punta Arenas",
-    "cobertura_radio": "Punta Arenas 88.1 FM / Puerto Natales 100.5 FM"
-  },
-  {
-    "titulo": "Conflicto armado en Colombia afectó a más de 2,6 millones de personas durante 2026.",
-    "enlace": "https://www.ovejeronoticias.cl/2026/12/conflicto-armado-en-colombia-afecto-a-mas-de-26-millones-de-personas-durante-2026/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "Ovejero Noticias",
-    "zona": "Punta Arenas",
-    "cobertura_radio": "Punta Arenas 88.1 FM / Puerto Natales 100.5 FM"
-  },
-  {
-    "titulo": "ANEF y asociaciones de funcionarios de Salud revisaron con el Gobierno casos de no renovación de contratas para el año 2027.",
-    "enlace": "https://www.ovejeronoticias.cl/2026/12/anef-y-asociaciones-de-funcionarios-de-salud-revisaron-con-el-gobierno-casos-de-no-renovacion-de-contratas-para-el-ano-2027/",
     "descripcion": "",
     "publicado": "",
     "medio": "Ovejero Noticias",
