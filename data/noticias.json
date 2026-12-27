@@ -1,5 +1,14 @@
 [
   {
+    "titulo": "Entregan cerca de $180 millones a regantes de Tongoy para implementar proyecto de riego subterráneo",
+    "enlace": "https://www.elcoquimbano.cl/2026/12/26/entregan-cerca-de-180-millones-a-regantes-de-tongoy-para-implementar-proyecto-de-riego-subterraneo/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "El Coquimbano",
+    "zona": "IV Región",
+    "cobertura_radio": "Toda la red Coquimbo"
+  },
+  {
     "titulo": "Seguridad Pública de Coquimbo detiene a asaltante y frustra robo tras avisos al 1420",
     "enlace": "https://www.elcoquimbano.cl/2026/12/24/seguridad-publica-de-coquimbo-detiene-a-asaltante-y-frustra-robo-tras-avisos-al-1420/",
     "descripcion": "",
@@ -81,13 +90,13 @@
     "cobertura_radio": "Toda la red Coquimbo"
   },
   {
-    "titulo": "Más de 4 kilos de droga y 25 mil cigarrillos incautados deja fiscalización en Región de Coquimbo",
-    "enlace": "https://www.elcoquimbano.cl/2026/12/21/mas-de-4-kilos-de-droga-y-25-mil-cigarrillos-incautados-deja-fiscalizacion-en-region-de-coquimbo/",
+    "titulo": "Cámara de Comercio y Turismo de La Serena pide adelantar contingente policial tras robo de vehículo a turistas",
+    "enlace": "https://www.elserenense.cl/comunales/2026/12/26/camara-de-comercio-y-turismo-de-la-serena-pide-adelantar-contingente-policial-tras-robo-de-vehiculo-a-turistas/",
     "descripcion": "",
     "publicado": "",
-    "medio": "El Coquimbano",
-    "zona": "IV Región",
-    "cobertura_radio": "Toda la red Coquimbo"
+    "medio": "El Serenense",
+    "zona": "La Serena",
+    "cobertura_radio": "Cobertura IV Región"
   },
   {
     "titulo": "Centenares de fieles celebraron la Misa de Nochebuena en la Catedral de La Serena",
@@ -164,15 +173,6 @@
   {
     "titulo": "CEAZA pronostica temperaturas sobre lo normal en toda la Región de Coquimbo este verano",
     "enlace": "https://www.elserenense.cl/comunales/2026/12/22/ceaza-pronostica-temperaturas-sobre-lo-normal-en-toda-la-region-de-coquimbo-este-verano/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "El Serenense",
-    "zona": "La Serena",
-    "cobertura_radio": "Cobertura IV Región"
-  },
-  {
-    "titulo": "En La Serena Carabineros detuvo a 4 personas por receptación: 27,7 kilos de cobre fueron decomisados",
-    "enlace": "https://www.elserenense.cl/comunales/2026/12/21/en-la-serena-carabineros-detuvo-a-4-personas-por-receptacion-277-kilos-de-cobre-fueron-decomisados/",
     "descripcion": "",
     "publicado": "",
     "medio": "El Serenense",
@@ -270,6 +270,51 @@
     "cobertura_radio": "Cobertura IV Región"
   },
   {
+    "titulo": "Bono Extraordinario de Apoyo a la Niñez beneficiará a 141 mil niños, niñas y adolescentes de la Región de Coquimbo",
+    "enlace": "https://serenaycoquimbo.cl/bono-extraordinario-de-apoyo-a-la-ninez-beneficiara-a-141-mil-ninos-ninas-y-adolescentes-de-la-region-de-coquimbo/?utm_source=rss&utm_medium=rss&utm_campaign=bono-extraordinario-de-apoyo-a-la-ninez-beneficiara-a-141-mil-ninos-ninas-y-adolescentes-de-la-region-de-coquimbo",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "Serena y Coquimbo",
+    "zona": "IV Región",
+    "cobertura_radio": "Toda la red Coquimbo"
+  },
+  {
+    "titulo": "Renovada plaza de Hurtado fortalece los espacios de recreación y el encuentro comunitario",
+    "enlace": "https://serenaycoquimbo.cl/renovada-plaza-de-hurtado-fortalece-los-espacios-de-recreacion-y-el-encuentro-comunitario/?utm_source=rss&utm_medium=rss&utm_campaign=renovada-plaza-de-hurtado-fortalece-los-espacios-de-recreacion-y-el-encuentro-comunitario",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "Serena y Coquimbo",
+    "zona": "IV Región",
+    "cobertura_radio": "Toda la red Coquimbo"
+  },
+  {
+    "titulo": "SAG Coquimbo finaliza dos nuevas campañas de Mosca de la Fruta en Monte Patria",
+    "enlace": "https://serenaycoquimbo.cl/sag-coquimbo-finaliza-dos-nuevas-campanas-de-mosca-de-la-fruta-en-monte-patria/?utm_source=rss&utm_medium=rss&utm_campaign=sag-coquimbo-finaliza-dos-nuevas-campanas-de-mosca-de-la-fruta-en-monte-patria",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "Serena y Coquimbo",
+    "zona": "IV Región",
+    "cobertura_radio": "Toda la red Coquimbo"
+  },
+  {
+    "titulo": "280 amplias casas a plena marcha en Ovalle gracias al MINVU",
+    "enlace": "https://serenaycoquimbo.cl/280-amplias-casas-a-plena-marcha-en-ovalle-gracias-al-minvu/?utm_source=rss&utm_medium=rss&utm_campaign=280-amplias-casas-a-plena-marcha-en-ovalle-gracias-al-minvu",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "Serena y Coquimbo",
+    "zona": "IV Región",
+    "cobertura_radio": "Toda la red Coquimbo"
+  },
+  {
+    "titulo": "Vecinos de Vicuña modernizan sede social e instalan sistema de riego gracias al fondo concursable de Aguas del Valle",
+    "enlace": "https://serenaycoquimbo.cl/vecinos-de-vicuna-modernizan-sede-social-e-instalan-sistema-de-riego-gracias-al-fondo-concursable-de-aguas-del-valle/?utm_source=rss&utm_medium=rss&utm_campaign=vecinos-de-vicuna-modernizan-sede-social-e-instalan-sistema-de-riego-gracias-al-fondo-concursable-de-aguas-del-valle",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "Serena y Coquimbo",
+    "zona": "IV Región",
+    "cobertura_radio": "Toda la red Coquimbo"
+  },
+  {
     "titulo": "Bancada de la pesca artesanal propone medidas urgentes para enfrentar fenómeno del Niño",
     "enlace": "https://serenaycoquimbo.cl/bancada-de-la-pesca-artesanal-propone-medidas-urgentes-para-enfrentar-fenomeno-del-nino/?utm_source=rss&utm_medium=rss&utm_campaign=bancada-de-la-pesca-artesanal-propone-medidas-urgentes-para-enfrentar-fenomeno-del-nino",
     "descripcion": "",
@@ -308,51 +353,6 @@
   {
     "titulo": "Valle del Elqui. Cierran ruta 41 antes de llegar a Complejo Fronterizo por crecida de río y socavón",
     "enlace": "https://serenaycoquimbo.cl/valle-del-elqui-cierran-ruta-41-antes-de-llegar-a-complejo-fronterizo-por-crecida-de-rio-y-socavon/?utm_source=rss&utm_medium=rss&utm_campaign=valle-del-elqui-cierran-ruta-41-antes-de-llegar-a-complejo-fronterizo-por-crecida-de-rio-y-socavon",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "Serena y Coquimbo",
-    "zona": "IV Región",
-    "cobertura_radio": "Toda la red Coquimbo"
-  },
-  {
-    "titulo": "Región Coquimbo. Colisión múltiple de vehículos deja una mujer fallecida y varios lesionados",
-    "enlace": "https://serenaycoquimbo.cl/region-coquimbo-colision-multiple-de-vehiculos-deja-una-mujer-fallecida-y-varios-lesionados/?utm_source=rss&utm_medium=rss&utm_campaign=region-coquimbo-colision-multiple-de-vehiculos-deja-una-mujer-fallecida-y-varios-lesionados",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "Serena y Coquimbo",
-    "zona": "IV Región",
-    "cobertura_radio": "Toda la red Coquimbo"
-  },
-  {
-    "titulo": "Región Coquimbo.  Mujer muere tras grave accidente vehicular",
-    "enlace": "https://serenaycoquimbo.cl/region-coquimbo-mujer-muere-tras-grave-accidente-vehicular/?utm_source=rss&utm_medium=rss&utm_campaign=region-coquimbo-mujer-muere-tras-grave-accidente-vehicular",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "Serena y Coquimbo",
-    "zona": "IV Región",
-    "cobertura_radio": "Toda la red Coquimbo"
-  },
-  {
-    "titulo": "La Serena. Motociclista quedó en riesgo vital tras colisión con camioneta",
-    "enlace": "https://serenaycoquimbo.cl/la-serena-motociclista-quedo-en-riesgo-vital-tras-colision-con-camioneta/?utm_source=rss&utm_medium=rss&utm_campaign=la-serena-motociclista-quedo-en-riesgo-vital-tras-colision-con-camioneta",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "Serena y Coquimbo",
-    "zona": "IV Región",
-    "cobertura_radio": "Toda la red Coquimbo"
-  },
-  {
-    "titulo": "Coquimbo. Peatón queda con lesiones graves tras ser atropellado",
-    "enlace": "https://serenaycoquimbo.cl/coquimbo-peaton-queda-con-lesiones-graves-tras-ser-atropellado/?utm_source=rss&utm_medium=rss&utm_campaign=coquimbo-peaton-queda-con-lesiones-graves-tras-ser-atropellado",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "Serena y Coquimbo",
-    "zona": "IV Región",
-    "cobertura_radio": "Toda la red Coquimbo"
-  },
-  {
-    "titulo": "La Serena. Colisión de alta energía. Vehículo quedó debajo de camión",
-    "enlace": "https://serenaycoquimbo.cl/la-serena-colision-de-alta-energia-vehiculo-quedo-debajo-de-camion/?utm_source=rss&utm_medium=rss&utm_campaign=la-serena-colision-de-alta-energia-vehiculo-quedo-debajo-de-camion",
     "descripcion": "",
     "publicado": "",
     "medio": "Serena y Coquimbo",
@@ -810,6 +810,15 @@
     "cobertura_radio": "Illapel 101.1 FM"
   },
   {
+    "titulo": "Más de 450 niños participaron en concurso de educación vial en el Choapa: Se entregaron 72 bicicletas equipadas",
+    "enlace": "https://www.elillapelino.cl/2026/12/26/mas-de-450-ninos-participaron-en-concurso-de-educacion-vial-en-el-choapa-se-entregaron-72-bicicletas-equipadas/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "El Illapelino",
+    "zona": "Illapel",
+    "cobertura_radio": "Illapel 101.1 FM"
+  },
+  {
     "titulo": "Municipalidad de Illapel y Gobierno Regional inician entrega de maíz para ganado caprino y ovino",
     "enlace": "https://www.elillapelino.cl/2026/12/21/municipalidad-de-illapel-y-gobierno-regional-inician-entrega-de-maiz-para-ganado-caprino-y-ovino/",
     "descripcion": "",
@@ -891,15 +900,6 @@
     "cobertura_radio": "Illapel 101.1 FM"
   },
   {
-    "titulo": "Hospital de Illapel inicia confirmación de horas por WhatsApp para evitar citas perdidas",
-    "enlace": "https://www.elillapelino.cl/2026/12/09/hospital-de-illapel-inicia-confirmacion-de-horas-por-whatsapp-para-evitar-citas-perdidas/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "El Illapelino",
-    "zona": "Illapel",
-    "cobertura_radio": "Illapel 101.1 FM"
-  },
-  {
     "titulo": "Cancelar una hora a tiempo puede beneficiar a otro paciente en Illapel",
     "enlace": "https://veetv.cl/cancelar-hora-tiempo-beneficiar-otro-paciente-illapel/",
     "descripcion": "",
@@ -916,6 +916,15 @@
     "medio": "VeeTV",
     "zona": "Illapel / Choapa",
     "cobertura_radio": "Illapel 101.1 FM / Salamanca 88.3 FM"
+  },
+  {
+    "titulo": "Detienen a tres jóvenes por lanzar fuegos artificiales en Salamanca",
+    "enlace": "https://www.elsalamanquino.cl/2026/12/26/detienen-a-tres-jovenes-por-lanzar-fuegos-artificiales-en-salamanca/",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "El Salamanquino",
+    "zona": "Salamanca",
+    "cobertura_radio": "Salamanca 88.3 FM / Cuncumén 88.3 FM"
   },
   {
     "titulo": "COGRID provincial coordina acciones de fiscalización ante denuncias por mortandad de peces en Cuncumén",
@@ -992,15 +1001,6 @@
   {
     "titulo": "Viña Wayra de Salamanca gana oro internacional con su vino Awatiry",
     "enlace": "https://www.elsalamanquino.cl/2026/12/14/vina-wayra-de-salamanca-gana-oro-internacional-con-su-vino-awatiry/",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "El Salamanquino",
-    "zona": "Salamanca",
-    "cobertura_radio": "Salamanca 88.3 FM / Cuncumén 88.3 FM"
-  },
-  {
-    "titulo": "Cerca de mil personas en 2026: Minera Los Pelambres fortalece la formación y empleabilidad en el Choapa",
-    "enlace": "https://www.elsalamanquino.cl/2026/12/14/cerca-de-mil-personas-en-2026-minera-los-pelambres-fortalece-la-formacion-y-empleabilidad-en-el-choapa/",
     "descripcion": "",
     "publicado": "",
     "medio": "El Salamanquino",
@@ -1548,6 +1548,15 @@
     "cobertura_radio": "Huasco - Freirina 97.1 FM"
   },
   {
+    "titulo": "Encuentran a persona desaparecida en playa Rodillo tras nueva emergencia marítima en Caldera",
+    "enlace": "https://www.nostalgica.cl/encuentran-a-persona-desaparecida-en-playa-rodillo-tras-nueva-emergencia-maritima-en-caldera/?utm_source=rss&utm_medium=rss&utm_campaign=encuentran-a-persona-desaparecida-en-playa-rodillo-tras-nueva-emergencia-maritima-en-caldera",
+    "descripcion": "",
+    "publicado": "",
+    "medio": "Nostalgica",
+    "zona": "Atacama",
+    "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
+  },
+  {
     "titulo": "¿Por qué la economía chilena vivió un 2026 tan complejo? Expertos apuntan a shocks externos junto a la menor producción minera",
     "enlace": "https://www.nostalgica.cl/por-que-la-economia-chilena-vivio-un-2026-tan-complejo-expertos-apuntan-a-shocks-externos-junto-a-la-menor-produccion-minera/?utm_source=rss&utm_medium=rss&utm_campaign=por-que-la-economia-chilena-vivio-un-2026-tan-complejo-expertos-apuntan-a-shocks-externos-junto-a-la-menor-produccion-minera",
     "descripcion": "",
@@ -1577,15 +1586,6 @@
   {
     "titulo": "Brote de ébola supera los 7.000 muertos en RD del Congo y alcanza un 50% de letalidad",
     "enlace": "https://www.nostalgica.cl/brote-de-ebola-supera-los-7-000-muertos-en-rd-del-congo-y-alcanza-un-50-de-letalidad/?utm_source=rss&utm_medium=rss&utm_campaign=brote-de-ebola-supera-los-7-000-muertos-en-rd-del-congo-y-alcanza-un-50-de-letalidad",
-    "descripcion": "",
-    "publicado": "",
-    "medio": "Nostalgica",
-    "zona": "Atacama",
-    "cobertura_radio": "Caldera 95.5 FM / Vallenar 93.9 FM"
-  },
-  {
-    "titulo": "Alto del Carmen enfrenta nuevos daños por crecidas de ríos y dispone albergues ante la emergencia",
-    "enlace": "https://www.nostalgica.cl/crecidas-de-rios-provocan-danos-y-obligan-a-suspender-actividades-de-baile-en-alto-del-carmen/?utm_source=rss&utm_medium=rss&utm_campaign=crecidas-de-rios-provocan-danos-y-obligan-a-suspender-actividades-de-baile-en-alto-del-carmen",
     "descripcion": "",
     "publicado": "",
     "medio": "Nostalgica",
@@ -1863,8 +1863,8 @@
     "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
   },
   {
-    "titulo": "De la contaminación de ríos a la confianza. Por Nicolás Alexis Jofré Vergara Docente del Magister en Gobierno y Asuntos Públicos, Universidad Católica de Temuco",
-    "enlace": "https://g5noticias.cl/2026/12/26/de-la-contaminacion-de-rios-a-la-confianza-por-nicolas-alexis-jofre-vergara-docente-del-magister-en-gobierno-y-asuntos-publicos-universidad-catolica-de-temuco/",
+    "titulo": "Punta Arenas: con más recursos y mayor cobertura comienza nueva versión del programa Apoyo a la Seguridad Alimentaria",
+    "enlace": "https://g5noticias.cl/2026/12/27/punta-arenas-con-mas-recursos-y-mayor-cobertura-comienza-nueva-version-del-programa-apoyo-a-la-seguridad-alimentaria/",
     "descripcion": "",
     "publicado": "",
     "medio": "G5",
@@ -1872,8 +1872,8 @@
     "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
   },
   {
-    "titulo": "Rodolfo Sapiains, académico U. de Chile y experto en ecoansiedad: «Recurrir solo a fuentes oficiales y confiables, y escuchar a quienes realmente investigan»",
-    "enlace": "https://g5noticias.cl/2026/12/26/rodolfo-sapiains-academico-u-de-chile-y-experto-en-ecoansiedad-recurrir-solo-a-fuentes-oficiales-y-confiables-y-escuchar-a-quienes-realmente-investigan-2/",
+    "titulo": "Migración: más de 15.000 mil Gaviotas de Franklin arribaron a la desembocadura del río Maipo",
+    "enlace": "https://g5noticias.cl/2026/12/27/migracion-mas-de-15-000-mil-gaviotas-de-franklin-arribaron-a-la-desembocadura-del-rio-maipo/",
     "descripcion": "",
     "publicado": "",
     "medio": "G5",
@@ -1881,8 +1881,8 @@
     "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
   },
   {
-    "titulo": "Autoridades del agro entregan cerca de $180 millones a regantes de Tongoy para implementar proyecto de riego subterráneo",
-    "enlace": "https://g5noticias.cl/2026/12/26/autoridades-del-agro-entregan-cerca-de-180-millones-a-regantes-de-tongoy-para-implementar-proyecto-de-riego-subterraneo/",
+    "titulo": "Diputado Cuello exige al canciller condenar amenaza militar de Trump contra Cuba",
+    "enlace": "https://g5noticias.cl/2026/12/26/diputado-cuello-exige-al-canciller-condenar-amenaza-militar-de-trump-contra-cuba/",
     "descripcion": "",
     "publicado": "",
     "medio": "G5",
@@ -1890,8 +1890,8 @@
     "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
   },
   {
-    "titulo": "Proyección 2027 en minería, energía y Metro exige reforzar el control preventivo en trabajos en altura",
-    "enlace": "https://g5noticias.cl/2026/12/26/proyeccion-2027-en-mineria-energia-y-metro-exige-reforzar-el-control-preventivo-en-trabajos-en-altura/",
+    "titulo": "Seremi de Salud fortalece vigilancia sanitaria y coordina estudios para evaluar riesgos asociados a la contingencia ambiental del río Maipo",
+    "enlace": "https://g5noticias.cl/2026/12/26/seremi-de-salud-fortalece-vigilancia-sanitaria-y-coordina-estudios-para-evaluar-riesgos-asociados-a-la-contingencia-ambiental-del-rio-maipo/",
     "descripcion": "",
     "publicado": "",
     "medio": "G5",
@@ -1899,8 +1899,8 @@
     "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
   },
   {
-    "titulo": "Estudio global de Pluxee e Ipsos: mientras líderes tecnológicos alertan sobre los riesgos de la IA, solo un 9% de los trabajadores teme utilizarla",
-    "enlace": "https://g5noticias.cl/2026/12/26/estudio-global-de-pluxee-e-ipsos-mientras-lideres-tecnologicos-alertan-sobre-los-riesgos-de-la-ia-solo-un-9-de-los-trabajadores-teme-utilizarla/",
+    "titulo": "Fernando Ubiergo llegará al Teatro Municipal de Quilpué con su concierto “La velocidad del tiempo”",
+    "enlace": "https://g5noticias.cl/2026/12/26/fernando-ubiergo-llegara-al-teatro-municipal-de-quilpue-con-su-concierto-la-velocidad-del-tiempo/",
     "descripcion": "",
     "publicado": "",
     "medio": "G5",
@@ -1908,8 +1908,8 @@
     "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
   },
   {
-    "titulo": "El desafío de mantener conectados nuestros mares y territorios insulares, por Matías del Campo, vicepresidente de Mercado B2C de Entel",
-    "enlace": "https://g5noticias.cl/2026/12/26/el-desafio-de-mantener-conectados-nuestros-mares-y-territorios-insulares-por-matias-del-campo-vicepresidente-de-mercado-b2c-de-entel-2/",
+    "titulo": "Diputado Jorge Guzmán impulsa proyecto para facilitar la nacionalización de deportistas extranjeros que quieran representar a Chile",
+    "enlace": "https://g5noticias.cl/2026/12/26/diputado-jorge-guzman-impulsa-proyecto-para-facilitar-la-nacionalizacion-de-deportistas-extranjeros-que-quieran-representar-a-chile/",
     "descripcion": "",
     "publicado": "",
     "medio": "G5",
@@ -1917,8 +1917,8 @@
     "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
   },
   {
-    "titulo": "Cómo recuperar el cuerpo después de un viaje prolongado en avión",
-    "enlace": "https://g5noticias.cl/2026/12/26/como-recuperar-el-cuerpo-despues-de-un-viaje-prolongado-en-avion/",
+    "titulo": "Agrupación musical «Kelu» de Valparaíso realizó exitosa gira nacional",
+    "enlace": "https://g5noticias.cl/2026/12/26/agrupacion-musical-kelu-de-valparaiso-realizo-exitosa-gira-nacional/",
     "descripcion": "",
     "publicado": "",
     "medio": "G5",
@@ -1926,8 +1926,8 @@
     "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
   },
   {
-    "titulo": "Programa de apoyo al emprendimiento de Colbún celebró 15 años con más de 900 graduados",
-    "enlace": "https://g5noticias.cl/2026/12/26/programa-de-apoyo-al-emprendimiento-de-colbun-celebro-15-anos-con-mas-de-900-graduados/",
+    "titulo": "Ministro de Minería y Presidenta Ejecutiva de Anglo American acuerdan desarrollar equipo de trabajo para materializar compensaciones a los afectados por derrames contaminantes",
+    "enlace": "https://g5noticias.cl/2026/12/26/ministro-de-mineria-y-presidenta-ejecutiva-de-anglo-american-acuerdan-desarrollar-equipo-de-trabajo-para-materializar-compensaciones-a-los-afectados-por-derrames-contaminantes/",
     "descripcion": "",
     "publicado": "",
     "medio": "G5",
@@ -1935,8 +1935,8 @@
     "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
   },
   {
-    "titulo": "Con Don Rorro de Sinergia por primera vez en Chiloé, Navega Fest reunió a más de 200 personas en su exitosa primera edición",
-    "enlace": "https://g5noticias.cl/2026/12/26/con-don-rorro-de-sinergia-por-primera-vez-en-chiloe-navega-fest-reunio-a-mas-de-200-personas-en-su-exitosa-primera-edicion/",
+    "titulo": "Policía Marítima incautó más de 34 litros de alcohol en playas de Valparaíso y Viña del Mar",
+    "enlace": "https://g5noticias.cl/2026/12/26/policia-maritima-incauto-mas-de-34-litros-de-alcohol-en-playas-de-valparaiso-y-vina-del-mar/",
     "descripcion": "",
     "publicado": "",
     "medio": "G5",
@@ -1944,8 +1944,8 @@
     "cobertura_radio": "Casablanca 96.9 FM / Zapallar-Concón 93.5 FM"
   },
   {
-    "titulo": "Universidad de Las Américas participa en estudio que validapsicométricamente Escala de Bienestar Subjetivo en adultos chilenos",
-    "enlace": "https://g5noticias.cl/2026/12/26/universidad-de-las-americas-participa-en-estudio-que-validapsicometricamente-escala-de-bienestar-subjetivo-en-adultos-chilenos/",
+    "titulo": "Everton confirma el primer golpe de la temporada y logra el fichaje del zaguero uruguayo Maximiliano Falcón, que llega desde el Inter de Miami",
+    "enlace": "https://g5noticias.cl/2026/12/26/everton-confirma-el-primer-golpe-de-la-temporada-y-logra-el-fichaje-del-zaguero-uruguayo-maximiliano-falcon-que-llega-desde-el-inter-de-miami/",
     "descripcion": "",
     "publicado": "",
     "medio": "G5",
